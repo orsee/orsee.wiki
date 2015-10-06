@@ -9,14 +9,21 @@ Before you will contribute anything, you need to setup local Git repository of O
 git clone git@github.com:orsee/orsee.git
 cd orsee
 ```
-This will create a directory with ORSEE code you will be working on.
+This will create a directory with ORSEE code you will be working on. The official ORSEE repository will be the only remote repository tracked in the local clone, and will be called ```origin```. 
 
 Also, you need own ORSEE fork on Github which you will be using for pushing your changes and creating pull requests. Once that is done, navigate to your new repository on Github and copy "clone" url. You need this to setup a new remote repo in your local ORSEE repository:
 ```
 git remote add my_fork git@github.com:<yourusername>/orsee.git
 git fetch my_fork
 ```
-
+The new remote repository you have just added will be called ```my_fork```. If you run ```git remote -v``` command, it should output something similar to this:
+```
+my_fork git@github.com:<yourusername>/orsee.git (fetch)
+my_fork git@github.com:<yourusername>/orsee.git (push)
+origin  git@github.com:orsee/orsee.git (fetch)
+origin  git@github.com:orsee/orsee.git (push)
+```
+ 
 ### Procedure to contribute new feature or bugfix to origin/develop 
 
 1. Create new branch with meaningful name, branched from `origin/develop`
