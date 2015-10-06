@@ -55,6 +55,7 @@ Function names are preceded by the tagsets file name in which they are found, fo
 * Exempted are functions in external code libraries that were included in ORSEE as is (in `tagsets/class.*`).
 
 New functions that fit functionally into existing tagsets should be located there. Functions of a complete new feature/module can go into a new tagset.
+
 ### Other notes
 
 Changes to the database structure are to be avoided, existing tables should be used wherever possible. Features that require changes to the database structure (other than bugfixes) will only be included in major new releases.
@@ -64,3 +65,6 @@ Any new feature/functionality needs to be able to switched on/off such that ORSE
 No parameters of features are to be hard-coded, they should go into `config/system.php` so they can be changed in the online configuration.
 
 New features should not interfere with existing features.
+
+### Useful links
+* [How to configure vim to stop using tabs](http://stackoverflow.com/questions/234564/tab-key-4-spaces-and-auto-indent-after-curly-braces-in-vim)
