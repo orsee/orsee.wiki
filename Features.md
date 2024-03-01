@@ -48,7 +48,7 @@
 
     
 
-## Technical features
+### Technical features
 
   * LAMP application
     * runs on Linux (or Windows or Mac or ...)
