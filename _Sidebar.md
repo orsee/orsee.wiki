@@ -44,13 +44,13 @@
     * [Email module](Email-module)
     * [Payment module](Payment-module)
   * Online configuration
-    * [System setup](Configuration:-System-setup)
-    * [My profile](Configuration:-My-profile)
-    * [Lab setup](Configuration:-Lab-setup)
-    * [Items](Configuration:-Items)
-    * [Communication and content](Configuration:-Communication-and-content)
-    * [Languages](Configuration:-Languages)
-    * [Participant profile fields](Configuration:-Participant-profile-fields)
-    * [Queries](Configuration:-Queries)
+    * [System setup](Configuration%3A-System-setup)
+    * [My profile](Configuration%3A-My-profile)
+    * [Lab setup](Configuration%3A-Lab-setup)
+    * [Items](Configuration%3A-Items)
+    * [Communication and content](Configuration%3A-Communication-and-content)
+    * [Languages](Configuration%3A-Languages)
+    * [Participant profile fields](Configuration%3A-Participant-profile-fields)
+    * [Queries](Configuration%3A-Queries)
   * Installation
   * Tips and tricks
