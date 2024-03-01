@@ -9,11 +9,11 @@ To register a session click on the `Create new` link in the sessions part of you
 
 `Send session reminder email ...`: Select the rule which should be applied at the time the session reminder is supposed to be sent to determine whether it should be sent indeed. You have three options:
 
-  * `when as many part. registered as needed plus reserve, else manually`: The session reminder email will only be sent if your session is completely full, that is when the number of enrolled subjects equals the number of needed subjects plus the number of reserve participants. Otherwise, a warning email will be sent to the experimenters that the session reminder email has not been sent, yet, and you can send the session reminder manually from the session's participant list (see section [[The experimenter view: Monitoring the enrolment process|Monitoring the enrolment process]]).
+  * `when as many part. registered as needed plus reserve, else manually`: The session reminder email will only be sent if your session is completely full, that is when the number of enrolled subjects equals the number of needed subjects plus the number of reserve participants. Otherwise, a warning email will be sent to the experimenters that the session reminder email has not been sent, yet, and you can send the session reminder manually from the session's participant list (see section [Monitoring enrollments](Monitoring-enrollments)).
   * `when as many participants registered as needed, else manually`: Similar as the option above, only that ORSEE will ignore the number of reserve participants. If the number of enrolled subjects equals or exceeds the number of needed subjects, the session reminder will be sent; otherwise the same as above applies.
   * `in any case, don't ask`: The session reminder email will be sent irrespective of the number of subjects enrolled in the session.
 
-The default rule for this field can be set in Options/[[Online configuration: System setup#Default values|Default values]] section.
+The default rule for this field can be set in Options/[Default values](Online-configuration%3A-System-setup#default-values) section.
 
 `Needed participants:` State the exact number of subjects that you need to carry out the experiment session.
 
@@ -23,9 +23,9 @@ The default rule for this field can be set in Options/[[Online configuration: Sy
 
 `Internal notes:` This field allows you to add a note about your session, for example the treatment conducted in this session. These notes will be included in the ORSEE recruitment report.
 
-`Public session note:` This field will only appear if the respective feature is enabled in Options/[[Online configuration: System setup#General settings|General settings]]. The  text entered here will appear on the participant's enrolment page, just below the session date and time. This way you can add additional instructions that apply to this specific session.
+`Public session note:` This field will only appear if the respective feature is enabled in Options/[General settings](Online-configuration%3A-System-setup#general-settings). The  text entered here will appear on the participant's enrollment page, just below the session date and time. This way you can add additional instructions that apply to this specific session.
 
-`Related budgets` and `Possible payment types`: If the [[Other experimenter interface features: Payment module|payment tracking module]] is enabled in Options/[[Online configuration: System setup#General settings|General settings]] and at the experiment level there is more than one budget or more than one payment type defined, then you can add the budgets to which payments will be charged ((see also [[Online configuration: Items#Budgets|Budgets]]) and the payment types allowed for this session (see also [[Online configuration: Items#Payment types|Payment types]]). If you choose only one payment type, it will be assumed that all payments in this session will be of this type. Similarly, if you choose only one budget here, then it will be assumed that all payments of the session will be charged to that budget.
+`Related budgets` and `Possible payment types`: If the [Payment tracking module](Payment-module) is enabled in Options/[General settings](Online-configuration%3A-System-setup#general-settings) and at the experiment level there is more than one budget or more than one payment type defined, then you can add the budgets to which payments will be charged ((see also [Budgets](Online-configuration%3A-Items#budgets)) and the payment types allowed for this session (see also [Payment types](Online-configuration%3A-Items#payment-types)). If you choose only one payment type, it will be assumed that all payments in this session will be of this type. Similarly, if you choose only one budget here, then it will be assumed that all payments of the session will be charged to that budget.
 
 `Session status:` The session status can be one of the following four options:
   * `planned`: This will put the session into the calendar, but it will not be visible to subjects and will not be included in invitation emails, such that no enrolment is possible.
