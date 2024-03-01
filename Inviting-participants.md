@@ -2,7 +2,7 @@
 
 After having created sessions and assigned participants, you probably want to invite your participants to enrol in your sessions. In order to send email invitation messages to your subjects, click on the `Send invitations` button in the participant part on your experiments' main page.
 
-For every [[Online configuration: Languages#Language main page|language you enabled for participants]], you will have to complete the fields below. The fields are pre-filled with defaults that can be edited in Options/[[Online configuration: Site content#Email templates|Email templates]].
+For every [language you enabled for participants](Online-configuration%3A-Languages), you will have to complete the fields below. The fields are pre-filled with defaults that can be edited in Options/[Email templates](Online-configuration%3A-Communication-and-site-content#email-templates).
 
 `Subject:` Enter the subject line of the invitation mail.
 
@@ -16,10 +16,10 @@ There are two options to send out e-mails. First, you can send the email only to
 
 _Note: You should always check the email text via the preview before sending the invitation email, in order to make sure that you are not sending out an empty session list. Empty session lists (which may also result when sessions filled up very quickly) are caught by the system and these emails are discarded, but not checking may lead to you believing that emails are sent out while they are not._
 
-The time needed for sending the e-mails depends on the system's configuration and the number of emails to send out. ORSEE uses an internal mail queue to send these e-mails. That is, the messages are not sent directly, but rather stored in the database for later delivery. A so called `regular task` will process the mail queue regularly (per default: every 5 minutes) and send out a defined number of e-mails each time (see section [[Other experimenter interface features: Mail queue|Mail queue]] for details).
+The time needed for sending the e-mails depends on the system's configuration and the number of emails to send out. ORSEE uses an internal mail queue to send these e-mails. That is, the messages are not sent directly, but rather stored in the database for later delivery. A so called `regular task` will process the mail queue regularly (per default: every 5 minutes) and send out a defined number of e-mails each time (see section [Mail queue](Mail-queue) for details).
 
 After clicking one of the `send` buttons, you will be redirected to the invitation page and a message appears informing you about the number of e-mails sent and the time needed to put them into the mail queue. You can monitor the mail queue for your experiment by clicking the `Monitor experiment mail queue` button in the participants section of the experiment main page.
 
-Note that you cannot send another invitation email until all invitation emails from this batch have been processed in the mail queue. After receiving the invitation email, participants can enroll for a session of your experiment as described above in section [[The participant view: Invitations and signing up for experiments|Invitations and signing up for experiments]].
+Note that you cannot send another invitation email until all invitation emails from this batch have been processed in the mail queue. After receiving the invitation email, participants can enroll for a session of your experiment as described above in section [Invitations and enrolling for experiments](Invitations-and-enrolling-for-experiments).
 
-If the respective features are enabled in Options/[[Online configuration: System setup#General settings|General settings]], you can also customize the enrollment confirmation email and the session reminder email for your experiment, vie the `Customize enrollment confirmation` and `Customize session reminder` buttons in the participants section of the experiment main page. The format is similar to editing the invitation email as described above.
+If the respective features are enabled in Options/[General settings](Online-configuration%3A-System-setup#general-settings), you can also customize the enrollment confirmation email and the session reminder email for your experiment, vie the `Customize enrollment confirmation` and `Customize session reminder` buttons in the participants section of the experiment main page. The format is similar to editing the invitation email as described above.
