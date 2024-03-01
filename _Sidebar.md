@@ -5,3 +5,5 @@
     * [Code contributing manual](Code-contributing-manual)
   * System overview
     * [Features](Features)
+      * [General Features](Features#general-features)
+      * [Technical Features](Features#technical-features)
