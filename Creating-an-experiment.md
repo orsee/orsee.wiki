@@ -1,8 +1,8 @@
-The experimenter area is accessible via the subdirectory `/admin`. If you are not logged in yet, you will be asked to enter your username and password. Note that //case matters// for username and password.
+The experimenter area is accessible via the subdirectory `/admin`. If you are not logged in yet, you will be asked to enter your username and password. Note that _case matters_ for username and password.
 
 After logging in, you arrive at the welcome screen of the experimenter view. From there you can jump to the different functions described below. Your current location is highlighted in the navigation bar. In the following we will explain the main functions of the system by providing a short tutorial on how to  organize a typical laboratory experiment.
 
-==== Creating an experiment ====
+*** Creating an experiment
 
 To register a new experiment choose ''Create new'' from the experiment section in the navigation bar or from the experiment overview page. You carefully have to fill in the fields which are explained below.
 
