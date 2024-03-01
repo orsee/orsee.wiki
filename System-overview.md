@@ -1,6 +1,6 @@
-==== Features ====
+# Features
 
-=== General features ===
+## General features
 
   * subject pool organization
     * freely customizable participant profile form
@@ -49,7 +49,7 @@
 
     
 
-=== Technical features ===
+## Technical features
 
   * LAMP application
     * runs on Linux (or Windows or Mac or ...)
