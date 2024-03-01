@@ -1,0 +1,3 @@
+
+To deal with legal requirements in some countries, and to provide trust to 
+potential participants, the laboratory may add here the institution's policy with respect to data collected in the recruitment system and the experiments. The page can be edited in Options/[[Online configuration: Site content#Public content|Public content]]  and switched on/off in Options/[[Online configuration: System setup#General settings|General settings]].
