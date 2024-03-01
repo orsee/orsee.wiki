@@ -99,4 +99,4 @@
     * [Styles](Installation%3A-Styles)
     * [Data import from old versions](Installation%3A-Data-import-from-old-versions)
     * [Data import from file](Installation%3A-Data-import-from-data-file)
-  * Tips and tricks
+  * [Tips and tricks](Tips-and-tricks)
