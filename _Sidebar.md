@@ -22,7 +22,7 @@
     * [Assigning participants](Assigning-participants)
     * [Permanent queries](Permanent-queries)
     * [Inviting participants](Inviting-participants)
-    * [Monitoring enrollments](Monitoring-enrollments)
+    * [Monitoring enrollments](Monitoring-the-enrollment-process)
     * [Completing a session](Completing-and-closing-a-session)
     * [Closing the experiment](Closing-the-experiment)
     * [ORSEE recruitment report](ORSEE-recruitment-report)
