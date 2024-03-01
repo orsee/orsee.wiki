@@ -37,6 +37,7 @@
     * [Searching for duplicates](Searching-for-duplicates)
     * [Reputation system](Reputation-system)
   * Other experimenter interface features
+    * [Calendar and events](Calendar-and-events)
   * Online configuration
   * Installation
   * Tips and tricks
