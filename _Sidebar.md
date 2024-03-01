@@ -34,7 +34,7 @@
     * [Editing participant profiles](Editing-participant-profiles)
     * [Bulk actions](Bulk-actions)
     * [Profile update requests](Profile-update-requests)
-    * [Searching for duplicates](Searching-for-duplicates)
+    * [Searching for duplicates](Searching-for-duplicate-profiles)
     * [Reputation system](Reputation-system)
   * Other experimenter interface features
     * [Calendar and events](Calendar-and-events)
