@@ -53,4 +53,12 @@
     * [Participant profile fields](Configuration%3A-Participant-profile-fields)
     * [Queries](Configuration%3A-Queries)
   * Installation
+    * [Prerequisites](Prerequisites)
+    * [Download and installation](Download-and-installation)
+    * [The main configuration file](The-main-configuration-file)
+    * [Regular tasks (cron)](Regular-tasks)
+    * [Web server statistics](Web-server-statistics)
+    * [Styles](Styles)
+    * [Data import from old versions](Data-import-from-old versions)
+    * [Data import from data file](Data-import-from-data-file)
   * Tips and tricks
