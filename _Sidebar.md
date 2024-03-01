@@ -45,7 +45,7 @@
     * [Email module](Email-module)
     * [Payment module](Payment-module)
   * Online configuration
-    * [System setup](Configuration%3A-System-setup)
+    * [System setup](Online-configuration%3A-System-setup)
       * [General settings](Configuration%3A-System-setup#general-settings)
       * [Default values](Configuration%3A-System-setup#default-values)
       * [Colors](Configuration%3A-System-setup#colors)
