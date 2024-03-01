@@ -10,7 +10,22 @@
     * [License](License)
     * [Introduction to the system](Introduction-to-the-system)
   * The participant view
+    * [Rules](Rules)
+    * [Privacy Policy](Privacy-Policy)
+    * [Subject pool registration](Subject-pool-registration)
+    * [Invitations and session enrollment](Invitations-and-session-enrollment)
+    * [Public calendar](Public-calendar)
+    * [FAQ](FAQ)
   * The experimenter view
+    * [Creating an experiment](Creating-an-experiment)
+    * [Creating sessions](Creating-sessions)
+    * [Assigning participants](Assigning-participants)
+    * [Permanent queries](Permanent-queries)
+    * [Inviting participants](Inviting-participants)
+    * [Monitoring enrollments](Monitoring-enrollments)
+    * [Completing a session](Completing-a-session)
+    * [Closing the experiment](Closing-the-experiment)
+    * [ORSEE recruitment report](ORSEE-recruitment-report)
   * Maintaining the subject pool
   * Other experimenter interface features
   * Online configuration
