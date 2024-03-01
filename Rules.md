@@ -1,0 +1,5 @@
+The section of the system which is accessible to the public consists of a number of pages which are described below. The pages can be made available in different languages, depending on the number of languages installed (see section [[Online configuration: Languages#Language main page|Languages]]). The default language for the public section can be set on the general options page (see section [[Online configuration: System setup#General settings|General settings]]).
+
+==== Rules ====
+This page displays the experiment rules defined by the laboratory management. The rules should contain some sentences about the reputation system used, and the experimenters' policy of handling no-shows and
+late-comers. They should also contain information about the typical procedure of an experiment, if there are payments or not etc. The page can be edited in Options/[[Online configuration: Site content#Public content|Public content]]  and switched on/off in Options/[[Online configuration: System setup#General settings|General settings]].
