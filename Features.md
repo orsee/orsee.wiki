@@ -1,5 +1,5 @@
 
-## General features
+### General features
 
   * subject pool organization
     * freely customizable participant profile form
