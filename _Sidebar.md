@@ -38,6 +38,19 @@
     * [Reputation system](Reputation-system)
   * Other experimenter interface features
     * [Calendar and events](Calendar-and-events)
+    * [Files](Files)
+    * [Statistics](Statistics)
+    * [Log files](Log-files)
+    * [Email module](Email-module)
+    * [Payment module](Payment-module)
   * Online configuration
+    * [System setup](Configuration:-System-setup)
+    * [My profile](Configuration:-My-profile)
+    * [Lab setup](Configuration:-Lab-setup)
+    * [Items](Configuration:-Items)
+    * [Communication and content](Configuration:-Communication-and-content)
+    * [Languages](Configuration:-Languages)
+    * [Participant profile fields](Configuration:-Participant-profile-fields)
+    * [Queries](Configuration:-Queries)
   * Installation
   * Tips and tricks
