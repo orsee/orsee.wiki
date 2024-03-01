@@ -1,6 +1,8 @@
-This is Developer wiki documentation for ORSEE. It is designed for people who understand how ORSEE works and would like to contribute. It covers various aspects of how the project is maintained and requirement for contributed code.
+This is the documentation for ORSEE.
 
-Developer instructions
+For people interested in contributing, we provide developer instructions:
 * [[Coding Style|Coding-style]]
 * [[Branching, contributing and releases|Branching,-contributing-and-releases]]
 * [[Code contributing manual|Code-contributing-manual]]
+
+For people using ORSEE, we provide extensive documentation for installing, configuring, and running ORSEE. Please use the sidebar to select your topic.
