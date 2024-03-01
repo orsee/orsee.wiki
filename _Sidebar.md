@@ -27,7 +27,7 @@
     * [Closing the experiment](Closing-the-experiment)
     * [ORSEE recruitment report](ORSEE-recruitment-report)
   * Maintaining the subject pool
-    * [Overview](Maintaining-the-subject-pool:-Overview)
+    * [Overview](Maintaining-the-subject-pool%3A-Overview)
     * [Unconfirmed participants](Unconfirmed-participants)
     * [Adding new participants](Adding-new-participants)
     * [Searching participants](Searching-participants)
