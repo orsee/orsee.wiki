@@ -27,6 +27,15 @@
     * [Closing the experiment](Closing-the-experiment)
     * [ORSEE recruitment report](ORSEE-recruitment-report)
   * Maintaining the subject pool
+    * [Overview](Maintaining-overview)
+    * [Unconfirmed participants](Unconfirmed-participants)
+    * [Adding new participants](Adding-new-participants)
+    * [Searching participants](Searching-participants)
+    * [Editing participant profiles](Editing-participant-profiles)
+    * [Bulk actions](Bulk-actions)
+    * [Profile update requests](Profile-update-requests)
+    * [Searching for duplicates](Searching-for-duplicates)
+    * [Reputation system](Reputation-system)
   * Other experimenter interface features
   * Online configuration
   * Installation
