@@ -13,7 +13,7 @@
     * [Rules](Rules)
     * [Privacy Policy](Privacy-Policy)
     * [Subject pool registration](Subject-pool-registration)
-    * [Invitations and session enrollment](Invitations-and-session-enrollment)
+    * [Invitations and enrollment](Invitations-and-enrollment)
     * [Public calendar](Public-calendar)
     * [FAQ](FAQ)
   * The experimenter view
