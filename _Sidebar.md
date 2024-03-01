@@ -23,7 +23,7 @@
     * [Permanent queries](Permanent-queries)
     * [Inviting participants](Inviting-participants)
     * [Monitoring enrollments](Monitoring-enrollments)
-    * [Completing a session](Completing-a-session)
+    * [Completing a session](Completing-and-closing-a-session)
     * [Closing the experiment](Closing-the-experiment)
     * [ORSEE recruitment report](ORSEE-recruitment-report)
   * Maintaining the subject pool
