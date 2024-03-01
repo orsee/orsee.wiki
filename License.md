@@ -3,8 +3,9 @@ The Online Recruitment System for Economic Experiments is `Citeware' and is avai
 
 The license in full text:
 
- <code>
-    Copyright (c) 2003-2024 Ben Greiner (m@ilben.de).
+<code>
+
+    Copyright (c) 2003-2024 Ben Greiner (m@ilben.de)
 
     Author(s): Ben Greiner
 
@@ -52,4 +53,5 @@ The license in full text:
     LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY
     WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY
     OF SUCH DAMAGE.
+
 </code>
