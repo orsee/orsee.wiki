@@ -41,6 +41,7 @@
     * [Files](Files)
     * [Statistics](Statistics)
     * [Log files](Log-files)
+    * [Mail queue](Mail-queue)
     * [Email module](Email-module)
     * [Payment module](Payment-module)
   * Online configuration
