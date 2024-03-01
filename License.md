@@ -1,4 +1,3 @@
-==== License ====
 
 The Online Recruitment System for Economic Experiments is `Citeware' and is available under a proprietary open source license. ORSEE is free of charge. However, researchers using the software to organize their experiments must acknowledge the software's use  by an appropriate citation [[http://link.springer.com/article/10.1007/s40881-015-0004-4 | of this article]].
 
