@@ -8,7 +8,7 @@ To register a new experiment choose `Create new` from the experiment section in 
 
 `Name:` State the _internal_ (meaningful) name of the experiment. This name will only be used on the internal pages and is therefore not accessible by possible participants. Choose a descriptive name so that you can later quickly find and identify your experiment.
 
-`Public name:` State the name under which this experiment should be advertised publicly (i.e. to participants). You should choose a generic, abstract name, which nevertheless allows for non-ambiguous identification, foe example `Experiment 2015-24`. This public name can be hidden in the public calendar, if wanted, see section [[Online configuration: System setup#General settings|General settings]] for details.
+`Public name:` State the name under which this experiment should be advertised publicly (i.e. to participants). You should choose a generic, abstract name, which nevertheless allows for non-ambiguous identification, foe example `Experiment 2015-24`. This public name can be hidden in the public calendar, if wanted, see section [[Online configuration: System setup#General settings|General-settings]] for details.
 
 `Description:` Shortly describe your experiment. This is for internal laboratory use only.
 
