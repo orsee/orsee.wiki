@@ -6,7 +6,7 @@ The basic installation of ORSEE is straightforward:
   * edit main configuration file, 
 and done. After that, you use the Online configuration to configure and customize your system.
 
-Download the systems' source code from sourceforge (or go via the ORSEE website at http://www.orsee.org). Unpack the tarball (or zipfile, if you downloaded that) in your webservers' path. Then change to the `install` directory. Here you find the file `INSTALL.howto`, which gives you detailed instructions on how to install the system.
+Download the systems' source code from GitHub (or go via the ORSEE website at http://www.orsee.org). Unpack the zipfile in your webservers' path. Then change to the `install` directory. Here you find the file `INSTALL.howto`, which gives you detailed instructions on how to install the system.
 
 Normally, for a new installation you first have to create your MySQL database and to import the database structure from the file `install/install.sql` by typing 
 
