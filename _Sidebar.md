@@ -59,6 +59,6 @@
     * [Regular tasks (cron)](Regular-tasks)
     * [Web server statistics](Web-server-statistics)
     * [Styles](Styles)
-    * [Data import from old versions](Data-import-from-old versions)
-    * [Data import from data file](Data-import-from-data-file)
+    * [Data import from old versions](Data-import-from-old-versions)
+    * [Data import from file](Data-import-from-file)
   * Tips and tricks
