@@ -1,5 +1,5 @@
 ### Branching
-
+ 
 We will mainly follow the model proposed at http://nvie.com/posts/a-successful-git-branching-model/ with some exceptions. There will be two permanent branches: `master` and `develop`.
 
 The `master` branch will be only be updated from `develop` for a new release. That is, each commit in `master` corresponds to a new release. In addition, there are temporary branches for bugfixes and features, which will mainly exist on developer’s forks. There may be public feature branches on ORSEE in case a major feature is developed in collaboration.
