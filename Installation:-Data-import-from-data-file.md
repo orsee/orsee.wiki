@@ -15,7 +15,7 @@ To prepare your ORSEE installation for the data import, do the following:
 
 The script will use the database configuration in `config/settings.php` to import the data.
 
-Unfortunately, the script can only import participant data, but not participation data. Importing past experiments and their participation details is much more complex. If you are upgrading from an older ORSEE version, please use the [[installation:data_import_from_old_versions|data_import.php script]].
+Unfortunately, the script can only import participant data, but not participation data. Importing past experiments and their participation details is much more complex. If you are upgrading from an older ORSEE version, please use the [data_import.php script](Installation%3A-Data-import-from-old-versions).
 
 The import script will not affect any existing participant data. If you want to start fresh, you will have to empty the exiting or_participants table (in SQL "DELETE FROM or_participants;"). If there is no `language` field defined in the data file and the configuration below (`en`, `de`, etc.), the import script will assume the "public standard language" from the ORSEE configuration for all imported participant profiles.
 
