@@ -33,11 +33,11 @@ This way you can work with the imported data, and in a last step you only "refre
 
 Before you import data from an old ORSEE version, do the following:
   * Install the new ORSEE version, including the database, by following the installation instructions in this wiki. 
-  * Review [[Online configuration: System setup#General settings|General settings]] and [[Online configuration: System setup#Default values|Default values]]: these will not be imported.
-  * Review [[Online configuration: Lab setup#Participant states|Participant states]] and [[Online configuration: Lab setup#Experiment participation states|Experiment participation states]], since some participant data will be mapped into these.
-  * Review [[Online configuration: Site content#Email templates|Email templates]], [[Online configuration: Languages#Datetime formats|Datetime formats]], and all [[Online configuration: Languages#Editing language symbols|language terms]], as these will not be imported. (There just have been too many changes to these between version 2 and 3, so an import would unlikely be successful.)
-  * If you are using a language other than English or German which are shipped with ORSEE, then [[Online configuration: Languages#Adding a language|create a new language]] in ORSEE (this will copy one of the existing ones). Then export your old language file in your old ORSEE and [[Online configuration: Languages#Importing a language file|import it into the new installation]] with the `update`(!) option, so you don't import unneeded language terms. Finally, carefully [[Online configuration: Languages#Editing language symbols|review the language terms]] of this language, as many have changed. 
-  * Configure the [[Online configuration: Participant profile fields|Participant profile fields]] that you would like to use.
+  * Review Options/[General settings](Online-configuration%3A-System-setup#general-settings) and Options/[Default values](Online-configuration%3A-System-setup#default-values): these will not be imported.
+  * Review Options/[Participant states](Online-configuration%3A-Laboratory-setup#participant-states) and Options/[Experiment participation states](Online-configuration%3A-Laboratory-setup#experiment-participation-states), since some participant data will be mapped into these.
+  * Review Options/[Email templates](Online-configuration%3A-Communication-and-site-content#email-templates), Options/[Datetime formats](Online-configuration%3A-Languages#datetime-formats), and all [language terms](Online-configuration%3A-Languages#editing-language-symbols), as these will not be imported. (There just have been too many changes to these between version 2 and 3, so an import would unlikely be successful.)
+  * If you are using a language other than English or German which are shipped with ORSEE, then [create a new language](Online-configuration%3A-Languages#adding-a-language) in ORSEE (this will copy one of the existing ones). Then export your old language file in your old ORSEE and [import it into the new installation](Online-configuration%3A-Languages#importing-a-language-file) with the `update`(!) option, so you don't import unneeded language terms. Finally, carefully [review the language terms](Online-configuration%3A-Languages#editing-language-symbols) of this language, as many have changed. 
+  * Configure the [Participant profile fields](Online-configuration%3A-Participant-profile-fields) that you would like to use.
 
 #### What will be imported and what not
 
@@ -79,7 +79,7 @@ The following tables will not be imported:
 
 The import script will need to know how fields in the old database relate to fields in the new database, such that the data can be imported correctly. It will also need to know how extensive the import will be (`all` or `participation`, see above).
 
-For convenience, ORSEE provides a kind of "wizard" to determine the correct settings. See section Options/[[Online configuration: Prepare data import|Prepare data import]] for details.
+For convenience, ORSEE provides a kind of "wizard" to determine the correct settings. See section Options/[Data import from old versions](Installation%3A-Data-import-from-old-versions) for details.
 
 When working with an uninterrupted old system, choose `all` as import modus for first import and `participation` as import modus when you do the refresh of participation data. 
 
@@ -89,12 +89,11 @@ Choose `all` if you are working with a closed-down system and only do the import
 
 Importing data will **delete all existing data** from the affected tables (see above) before entering the new data.
 
-The data import is executed by the script `install/data_import.php`. You copy the output of the [[Online configuration: Prepare data import|import preparation]] into the `install/data_import.php` file (or you edit it yourself).
+The data import is executed by the script `install/data_import.php`. You copy the output of the [import preparation](Installation%3A-Data-import-from-old-versions) into the `install/data_import.php` file (or you edit it yourself).
 
 Then, you switch to the `install` folder and run
-<code>
-php data_import.php
-</code>
+
+<code>php data_import.php</code>
 
 The script will inform you about its progress. It may take quite a while to import the data if your old database is large.
 
