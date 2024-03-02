@@ -1,7 +1,7 @@
 
 ### Default and saved queries
 
-The query tool to search for participants and to assign participants to experiments is described in detail in sections [[Maintaining the subject pool: Searching participants|Searching participants]] and [[The experimenter view: Assigning participants|Assigning participants]]. ORSEE allows you to set default queries (that will be loaded onto a search form when no search has been conducted yet in the current session (otherwise the last search is loaded). 
+The query tool to search for participants and to assign participants to experiments is described in detail in sections [Searching participants](Searching-participants) and [Assigning participants](Assigning-participants). ORSEE allows you to set default queries (that will be loaded onto a search form when no search has been conducted yet in the current session (otherwise the last search is loaded). 
 
 You can create default queries for `search for active participants`, `search within all participants`, `assigning participants to experiments`, and `de-assigning participants from experiments`. When you click on the respective link, you will be taken to a query tool search form exactly as the ones used for the actual searches. You can edit the form, and a click on `Save query` will save the default search.
 
@@ -11,7 +11,7 @@ _Note: Queries for assignment of participants to experiments are automatically s
 
 ### Query result lists
 
-The custom participant profile fields defined in Options/[[Online configuration: Participant profile fields#Participant profile form|Participant profile form]] as well as many other participant profile properties are included in many reports, lists, and tables within the recruitment system. In Options/Query result lists you can define exactly which columns should be included in the tables, and also the default search order for the rows in these tables. The specific tables are: 
+The custom participant profile fields defined in Options/[Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form) as well as many other participant profile properties are included in many reports, lists, and tables within the recruitment system. In Options/Query result lists you can define exactly which columns should be included in the tables, and also the default search order for the rows in these tables. The specific tables are: 
   * search results table for active participants
   * search results table for all participants
   * results table after assign/deassign query
