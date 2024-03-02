@@ -8,7 +8,7 @@ Specifically, the following emails are sent through the mail queue:
   * participant exclusion emails
   * bulk emails (from search results, unconfirmed profile list, session participant list)
 
-That is, these emails are not sent immediately to the recipient, but first to a queue table in the database. A [[Online configuration: System setup#Regular tasks|regular system task]] processes the mail queue every 5 minutes (or whatever you defined in Options/[[Online configuration: System setup#Regular tasks|regular system task]]) and each time sends out 50 e-mails (or whatever you defined in [[Online configuration: System setup#General settings|General settings]]).
+That is, these emails are not sent immediately to the recipient, but first to a queue table in the database. A [regular system task](Online-configuration%3A-System-setup#regular-tasks) processes the mail queue every 5 minutes (or whatever you defined in Options/[Regular tasks](Online-configuration%3A-System-setup#regular-tasks)) and each time sends out 50 e-mails (or whatever you defined in [General settings](Online-configuration%3A-System-setup#general-settings)).
 
 You can access a particular experiment's mail queue from the respective experiment main page, or watch the whole mail queue the `Statistics`/`Monitoring` section. If there are many emails in the mail queue, the display is paged. You can access a respective participant's profile page or an experiment's main page directly from the queue.
 
