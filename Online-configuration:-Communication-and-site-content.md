@@ -9,7 +9,7 @@ The Options/Email templates page allows you to edit the texts for all templates 
 
 When you access Options/Email templates, you will see a list of all email texts in all installed languages. To change a text, follow the respective `Edit` link on the right. In the texts you may use some variables explained below. All variables are enclosed by '#'. 
 
-In all emails to participants, you may use the value of their respective participant form fields (see section [[Online configuration: Participant profile fields#Participant profile form|Participant profile form]]). To do so, enclose the `mysql_column_name` of that field with '#' (e.g. #fname#, #lname#, #field_of_studies#).
+In all emails to participants, you may use the value of their respective participant form fields (see section [Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form)). To do so, enclose the `mysql_column_name` of that field with `#` (e.g. `#fname#`, `#lname#`, `#field_of_studies#`).
 
 The currently used email templates are:
 
@@ -31,7 +31,7 @@ The currently used email templates are:
     * `#experiment_name#`: the internal name of the experiment,
     * `#session_name#`: the date and time of the session,
     * `#nr_participants#`: the number of registered participants,
-    * `#disclaimer#`: possibly empty, an explanation why the session reminder e-mail was not sent if it wasn't (e.g. too few registered participants).
+    * `#disclaimer#`: possibly empty, an explanation why the session reminder e-mail was not sent if it wasn't (e.g., too few registered participants).
 
   * `default_invitation_internet`: Invitation email template for internet experiments. Currently not used in ORSEE, but might be used in later versions. You can create different versions of the default for different "external experiment types" - see below this list.
 
@@ -68,7 +68,7 @@ The currently used email templates are:
   * `public_participant_exclusion`: The e-mail informing participants that they are automatically excluded from further registrations for experiments. Variables: `subject variables` as discussed above, and
     * `#number_noshowup#`: the number of times the participant has not shown up.
 
-  * `public_password_reset`: The text of the e-mail that is send to the subject's email address when the subject requested a password reset. This is only used when the subject authentication method is `username/password` (see also section [[Online configuration: System setup#Subject authentication|Subject authentication]]). Variables: `subject variables` as discussed above, and 
+  * `public_password_reset`: The text of the e-mail that is send to the subject's email address when the subject requested a password reset. This is only used when the subject authentication method is `username/password` (see also section [Subject authentication](Online-configuration%3A-System-setup#subject-authentication)). Variables: `subject variables` as discussed above, and 
   * `#email#`: the email address of the subject,
   * `#password_reset_link#`: the link to reset the password.
 
@@ -87,12 +87,12 @@ From ORSEE 3.1.1: Experiment invitation email templates (`default_invitation_xx`
 
 For example, say you created an external experiment type "Eye-tracking experiment" which is of internal experiment type "laboratory", but you want to have a different email template for these kinds of experiments. Then:
 
-    * Look up the external experiment type id of this type of experiment (see first column in the overview table under Options/Experiment types). Let's say that id is "4".
-    * Create a new email template named `default_invitation_laboratory_4`.
+* Look up the external experiment type id of this type of experiment (see first column in the overview table under Options/Experiment types). Let's say that id is "4".
+* Create a new email template named `default_invitation_laboratory_4`.
 From now on, this template will be used as default email invitation text for invitation emails for this type of experiments. 
 
 
-Technically, when ORSEE loads the invitation email page and no email text exists, then it first looks if it can find the template `default_invitation_**IntExpType**_**ExtExpTypeID**`. If it cannot find such a template, it will load `default_invitation_**IntExpType**`.
+Technically, when ORSEE loads the invitation email page and no email text exists, then it first looks if it can find the template `default_invitation_`**IntExpType**`_`**ExtExpTypeID**` `. If it cannot find such a template, it will load `default_invitation_`**IntExpType**` `.
 
 
 ### FAQs
