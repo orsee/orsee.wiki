@@ -17,6 +17,6 @@ The provided statistics currently include tables and figures on:
   * monthly count per participation status
   * monthly share of no-shows
 
-A text version of the subject pool statistics can be regularly sent by e-mail to subscribed experimenters (see Options/[[Online configuration: System setup#Regular tasks|Regular tasks]] and Options/[[Online configuration: System setup#My profile|Preferences]]).
+A text version of the subject pool statistics can be regularly sent by e-mail to subscribed experimenters (see Options/[Regular tasks](Online-configuration%3A-System-setup#regular-tasks) and Options/[My profile](Online-configuration%3A-My-profile)).
 
-`Webserver statistics` are produced with the help of a [[Online configuration: System setup#Regular tasks|regular task]] that runs the program 'webalizer' on the subset of the server log that applies to the ORSEE installation. The installation and configuration is described in section [[Installation: Web_server_statistics|Web server statistics]].
+`Webserver statistics` are produced with the help of a [regular task](Online-configuration%3A-System-setup#regular-tasks) that runs the program 'webalizer' on the subset of the server log that applies to the ORSEE installation. The installation and configuration is described in section [Web server statistics](Installation%3A-Web-server-statistics).
