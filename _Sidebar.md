@@ -9,14 +9,14 @@
       * [Technical Features](Features#technical-features)
     * [License](License)
     * [Introduction to the system](Introduction-to-the-system)
-  * The participant view
+  * **The participant view**
     * [Rules](Rules)
     * [Privacy Policy](Privacy-Policy)
     * [Subject pool registration](Subject-pool-registration)
     * [Invitations and enrollment](Invitations-and-enrolling-for-experiments)
     * [Public calendar](Public-calendar)
     * [FAQ](FAQ)
-  * The experimenter view
+  * **The experimenter view**
     * [Creating an experiment](Creating-an-experiment)
     * [Creating sessions](Creating-sessions)
     * [Assigning participants](Assigning-participants)
@@ -26,7 +26,7 @@
     * [Completing a session](Completing-and-closing-a-session)
     * [Closing the experiment](Closing-the-experiment)
     * [ORSEE recruitment report](ORSEE-recruitment-report)
-  * Maintaining the subject pool
+  * **Maintaining the subject pool**
     * [Overview](Maintaining-the-subject-pool%3A-Overview)
     * [Unconfirmed participants](Unconfirmed-participants)
     * [Adding new participants](Adding-new-participants)
@@ -36,7 +36,7 @@
     * [Profile update requests](Profile-update-requests)
     * [Searching for duplicates](Searching-for-duplicate-profiles)
     * [Reputation system](Reputation-system)
-  * Other experimenter interface features
+  * **Other experimenter interface features**
     * [Calendar and events](Calendar-and-events)
     * [Files](Files)
     * [Statistics](Statistics)
@@ -44,7 +44,7 @@
     * [Mail queue](Mail-queue)
     * [Email module](Email-module)
     * [Payment module](Payment-module)
-  * Online configuration
+  * **Online configuration**
     * [System setup](Online-configuration%3A-System-setup)
       * [General settings](Online-configuration%3A-System-setup#general-settings)
       * [Default values](Online-configuration%3A-System-setup#default-values)
@@ -90,7 +90,7 @@
     * [Queries](Online-configuration%3A-Queries)
       * [Default and saved queries](Online-configuration%3A-Queries#default-and-saved-queries)
       * [Query result lists](Online-configuration%3A-Queries#query-result-lists)
-  * Installation
+  * **Installation**
     * [Prerequisites](Installation%3A-Prerequisites)
     * [Download and installation](Installation%3A-Download-and-installation)
     * [The main configuration file](Installation%3A-The-main-configuration-file)
@@ -99,4 +99,4 @@
     * [Styles](Installation%3A-Styles)
     * [Data import from old versions](Installation%3A-Data-import-from-old-versions)
     * [Data import from file](Installation%3A-Data-import-from-data-file)
-  * [Tips and tricks](Tips-and-tricks)
+  * **[Tips and tricks](Tips-and-tricks)**
