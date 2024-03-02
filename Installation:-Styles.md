@@ -6,7 +6,7 @@ All styles are located in the `styles/` directory in ORSEE's system root. Every 
 <code>cd styles 
 cp -r oldstyle newstyle</code>
 
-In the following we describe the files which are taken for HTML output. The colors in ORSEE can be directly configured in Options/[[Online configuration: System setup#Colors|Colors]].
+In the following we describe the files which are taken for HTML output. The colors in ORSEE can be directly configured in Options/[Colors](Online-configuration%3A-System-setup#colors).
 
 For each style, there are the following files which deal with HTML-Output:
 
@@ -26,7 +26,7 @@ In `html_header.php` you will have to use include a placeholder for the navigati
 From two styles that are shipped with ORSEE, `orsee` uses `#navigation#` and `orsee2` uses `#navigation_horizontal#`.
 
 Further, you can use placeholders for colors. In particular, the default styles shipped with ORSEE use the color placeholders `#html_header_top_bar_background#`, 
-`#html_header_logo_bar_background#`, and `#html_header_menu_background#`, which can be set in Options/[[Online configuration: System setup#Colors|Colors]].
+`#html_header_logo_bar_background#`, and `#html_header_menu_background#`, which can be set in Options/[Colors](Online-configuration%3A-System-setup#colors).
 
 ### Other style files
 
