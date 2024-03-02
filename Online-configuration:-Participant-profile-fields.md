@@ -2,9 +2,9 @@
 ### Participant profile form
 
 #### Introduction
-This configuration option allows you add new data fields for participant profiles (i.e. create new columns in the ORSEE participants table, and configure the properties and behavior of those fields in the application. (IN version 2.3 of ORSEE, this functionality was located in the configuration file `config/participant_form.php`. It now has been extended and moved into the online configuration.)
+This configuration option allows you add new data fields for participant profiles (i.e. create new columns in the ORSEE participants table, and configure the properties and behavior of those fields in the application.
 
-You should read this section very carefully and make a full plan of your changes before starting implementing your changes. The involved operations (like creating new columns in the database table have the potential to break your system. Also, you should disable access to the public section (in Options/[[Online configuration: System setup#General settings|General settings]]) while working on the profile field setup, and maybe even consider disabling other administrator accounts during this time.
+You should read this section very carefully and make a full plan of your changes before starting implementing your changes. The involved operations (like creating new columns in the database table have the potential to break your system. Also, you should disable access to the public section (in Options/[General settings](Online-configuration%3A-System-setup#general-settings)) while working on the profile field setup, and maybe even consider disabling other administrator accounts during this time.
 
 Creating a new field in the participant form involves three basic steps:
 
@@ -12,7 +12,7 @@ Creating a new field in the participant form involves three basic steps:
   - Set up the properties of the respective field.
   - Put the field into the participant profile template, such that it will be shown in the profile.
 
-Below we will describe the first two steps. The third step is described in section [[Online configuration: Participant profile fields#Participant profile template |Participant profile template]]. Additionally, in Options/[[Online configuration: Participant profile fields#Items for profile fields|Items for profile fields]] you can add/edit/delete items for certain participant profile fields (e.g. field of studies, or professions), and in Options/[[Online configuration: Queries|Queries]] you configure which profile fields will be included as columns in various participant lists in the system.
+Below we will describe the first two steps. The third step is described in section [Participant profile template](Online-configuration%3A-Participant-profile-fields#participant-profile-template). Additionally, in Options/[Items for profile fields](Online-configuration%3A-Participant-profile-fields#items-for-profile-fields) you can add/edit/delete items for certain participant profile fields (e.g., field of studies, or professions), and in Options/[Queries](Online-configuration%3A-Queries) you configure which profile fields will be included as columns in various participant lists in the system.
 
 #### Create a new column in the database
 
@@ -32,7 +32,7 @@ When you click on the Configure/Edit link, a form will appear that let's you con
 
 There is an (English-only) online help available for this form, the help texts will popup as tooltips when you move your mouse over the respective fields. So there is no reason to explain each field in detail here.
 
-Whenever an option requires a language symbol (that is, an entry in the `or_lang` language table), this can be created in Options/Languages/[[Online configuration: Languages#Adding a language symbol|Add symbol]] (your admin type will need the right to create a language symbol). You will need to use the same shortcut for the symbol as provided in the field. 
+Whenever an option requires a language symbol (that is, an entry in the `or_lang` language table), this can be created in Options/Languages/[Adding a language symbol](Online-configuration%3A-Languages#adding-a-language-symbol) (your admin type will need the right to create a language symbol). You will need to use the same shortcut for the symbol as provided in the field. 
 
 Other fields may ask for regular expressions. The expressions need to be entered including a starting and a trailing slash (/). This allows you to add expression modifiers after the trailing slash. For a complete documentation of Perl Compatible Regular Expressions (PCRE) as used in PHP, see here: http://php.net/manual/en/pcre.pattern.php.
 
@@ -49,11 +49,11 @@ Please note that if you delete a profile field, the data in this field/column wi
 
 ### Participant profile template
 
-Under Options/Participant profile form template you can change the profile form that is displayed to participants (`profile_form_public `) and an admin-only section of it (`profile_form_admin_part`). The main difference between the templates `profile_form_public` and `profile_form_admin_part` is that in the latter you only enter participant profile fields that have been configured as `admin-only` in Options/[[Online configuration: Participant profile fields#Participant profile form|Participant profile form]], while in the former you can add all other participant profile fields.
+Under Options/Participant profile form template you can change the profile form that is displayed to participants (`profile_form_public `) and an admin-only section of it (`profile_form_admin_part`). The main difference between the templates `profile_form_public` and `profile_form_admin_part` is that in the latter you only enter participant profile fields that have been configured as `admin-only` in Options/[Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form), while in the former you can add all other participant profile fields.
 
 The main page shows both forms in their current state (and the current draft of the templates in case they differ from the currently active version).
 
-The participant profile form can be customized to the different [[Online configuration: Lab setup#Sub-subjectpools|sub-subjectpools]] defined in the system. The select list and `Apply` button above the template table allow you to display the profile form as they will be seen by the different sub-subject pools.
+The participant profile form can be customized to the different [sub-subjectpools](Online-configuration%3A-Laboratory-setup#sub-subjectpools) defined in the system. The select list and `Apply` button above the template table allow you to display the profile form as they will be seen by the different sub-subject pools.
 
 A click on the `Edit` button next to the respective public or admin template will take you to the template edit page. The page has three parts side by side.
   * On the left side, you see the currently active template, how it is shown when persons access it in the system.
@@ -70,15 +70,15 @@ There are four types of placeholders that can be used. Placeholders are always e
 
 _FORM FIELDS_
 
-`#field_name#`: If there is a participant form field defined in Options/[[Online configuration: Participant profile fields#Participant profile form|Participant profile form]] that has `field_name` as its `mysql_column_name`, then this placeholder will be replaced with the HTML form item of that field. Remember that the `admin-only` fields are available in template `profile_form_admin_part`, and all other fields are available in template `profile_form_public`.
+`#field_name#`: If there is a participant form field defined in Options/[Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form) that has `field_name` as its `mysql_column_name`, then this placeholder will be replaced with the HTML form item of that field. Remember that the `admin-only` fields are available in template `profile_form_admin_part`, and all other fields are available in template `profile_form_public`.
 
 _LANGUAGE SYMBOLS_
 
-`lang[lang_symbol_name]`: If a language symbol is defined in the ORSEE `lang` table (see Options/[[Online configuration: Languages#Introduction|Languages]]) under the name `lang_symbol_name`, then this placeholder will be replaced by its value in the current language.
+`lang[lang_symbol_name]`: If a language symbol is defined in the ORSEE `lang` table (see Options/[Languages](Online-configuration%3A-Languages)) under the name `lang_symbol_name`, then this placeholder will be replaced by its value in the current language.
 
 _ERROR HIGHLIGHTING_
 
-`#error_field_name#`: If a `compulsory` or `perl_regexp` condition is not met for a participant form field named `field_name` after submitting, then `#error_field_name#` is replaced by a ` bgcolor="orange" ` (or whatever color is defined in Options/[[Online configuration: System setup#Colors|Colors]]) when the form is returned with an error message. That is, using this as in `<tr #error_email#>` will highlight that table row in orange if the conditions for the email field were not met.
+`#error_field_name#`: If a `compulsory` or `perl_regexp` condition is not met for a participant form field named `field_name` after submitting, then `#error_field_name#` is replaced by a ` bgcolor="orange" ` (or whatever color is defined in Options/[Colors](Online-configuration%3A-System-setup#colors)) when the form is returned with an error message. That is, using this as in `<tr #error_email#>` will highlight that table row in orange if the conditions for the email field were not met.
 
 _CONDITIONAL STATEMENTS_
 
@@ -86,18 +86,18 @@ If a construct of the form `{ #some_condition#   some content }` is found, then 
   * `#multiple_participant_languages_exist#` evaluates to true if there are more than one ORSEE system languages available to participants.
   * `#is_admin#` evaluates to true if the participant profile is shown in the admin section of ORSEE.
   * `#is_not_admin#` evaluates to true if the participant profile is shown in the public section of ORSEE.
-  * `#is_subjectpool_X#` evaluates to true if the  (self-selected) sub-subjectpool of the subject had the id number `X`. So, for example, `#is_subjectpool_1#` evaluates to true if this subject's subject pool is the "unspecified" default subject pool in ORSEE. The subject pool id numbers can be seen in Options/[[Online configuration: Lab setup#Sub-subjectpools|Sub-subjectpools]]. Note that ORSEE assumes consistency here. That is, if a form field is only defined for certain subpools in Options/[[Online configuration: Participant profile fields#Participant profile form|Participant profile form]], then it should also be only shown for those subpools in this participant form template using the `#is_subjectpool_X#` conditional statement above. If that construction does not match, then there might be some errors in evaluating the form. As a simple example, if Options/[[Online configuration: Participant profile fields#Participant profile form|Participant profile form]] defines a compulsory form field for a subpool but that form field is not included in the form for this subpool, it will be evaluated as empty and may result in an error message when submitting the participant form.
+  * `#is_subjectpool_X#` evaluates to true if the  (self-selected) sub-subjectpool of the subject had the id number `X`. So, for example, `#is_subjectpool_1#` evaluates to true if this subject's subject pool is the "unspecified" default subject pool in ORSEE. The subject pool id numbers can be seen in Options/[Sub-subjectpools](Online-configuration%3A-Laboratory-setup#sub-subjectpools). Note that ORSEE assumes consistency here. That is, if a form field is only defined for certain subpools in Options/[Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form), then it should also be only shown for those subpools in this participant form template using the `#is_subjectpool_X#` conditional statement above. If that construction does not match, then there might be some errors in evaluating the form. As a simple example, if Options/[Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form) defines a compulsory form field for a subpool but that form field is not included in the form for this subpool, it will be evaluated as empty and may result in an error message when submitting the participant form.
   * `#is_part_create_form#` Only available in the admin section, this evaluates to true when the form is displayed on a participant profile creation page (as opposed to a participant profile edit page), i.e. when you create a new participant.
 
 ### Items for profile fields
 
-Whenever you create a participant form field of type `select_lang` or `radioline_lang` in Options/[[Online configuration: Participant profile fields#Participant profile form|Participant profile form]], a new 
+Whenever you create a participant form field of type `select_lang` or `radioline_lang` in Options/[Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form), a new 
 configuration option is added on the Options page under the heading `Items for profile fields of type "select_lang"/"radioline_lang"`. These links allow you to to add, edit, and delete fields in that select and radioline lists.
 
 After you click on the profile field name in Options/Items for profile fields, you will see a list of all defined items in all installed languages (e.g. after clicking on `Professions` you will see the list of professions known to the system). 
 
-Use the 'Create new' button to add a new item to the list, and the 'Edit' buttons to change existing items on the list. On the edit page of an item, simply provide the item name in all installed languages. You can also drag a category name up and down in the list, and save the order by clicking `Save order`. The select field in the participant profile form will be populated in this order, provided that did not choose `order alphabetically` for this field in Options/[[Online configuration: Participant profile fields#Configuring a participant profile field|Participant profile form]]. 
+Use the 'Create new' button to add a new item to the list, and the 'Edit' buttons to change existing items on the list. On the edit page of an item, simply provide the item name in all installed languages. You can also drag a category name up and down in the list, and save the order by clicking `Save order`. The select field in the participant profile form will be populated in this order, provided that did not choose `order alphabetically` for this field in Options/[Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form). 
 
 ### Fields to anonymize in anonymization bulk action
 
-Under this option, you can select the participant form fields that should be anonymized upon using the [[Maintaining the subject pool: Bulk Actions|bulk anonymization feature]], and to which values they should be set.
+Under this option, you can select the participant form fields that should be anonymized upon using the [bulk anonymization feature](Bulk-actions), and to which values they should be set.
