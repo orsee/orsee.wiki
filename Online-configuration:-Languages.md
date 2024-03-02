@@ -31,11 +31,11 @@ In Options/Date and time formatting you can customize the language-specific disp
 
 In the section Options/Languages you can edit the `language symbols` (the words and sentences used in ORSEE) and the languages themselves. On the languages main page all installed  languages are listed. if you make a language `available for participants`, then participants will be able to choose this language in their profile. If you make a language `available in public area`, then visitors of the public area of the recruitment system can switch to this language to view the pages.
 
-The language that is configured as the `public standard language` in Options/[[Online configuration: System setup#General settings|General settings]] must be `available in the public area`. To change to another `public standard language`, you will have to enable at least one more language here as `available in the public area`, such that you can switch to it as `public standard language` in the Options/[[Online configuration: System setup#General settings|General settings]]. (You can disable a language only when it is not the `public standard language`.)
+The language that is configured as the `public standard language` in Options/[General settings](Online-configuration%3A-System-setup#general-settings) must be `available in the public area`. To change to another `public standard language`, you will have to enable at least one more language here as `available in the public area`, such that you can switch to it as `public standard language` in the Options/[General settings](Online-configuration%3A-System-setup#general-settings). (You can disable a language only when it is not the `public standard language`.)
 
 ### Adding a language symbol
 
-When defining new custom fields for the participant profile form (see [[Online configuration: Participant profile fields#Participant profile form|Participant profile form]]), you may need to add a new language symbol for the field (in order to keep the participant profile form multilingual). You can add a language symbol by clicking on the `Add symbol` button and providing a `Symbol name` (which will be used in the profile form as the shortcut that refers to the respective language term) as well as the symbol's expression in each installed language.
+When defining new custom fields for the participant profile form (see [Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form)), you may need to add a new language symbol for the field (in order to keep the participant profile form multilingual). You can add a language symbol by clicking on the `Add symbol` button and providing a `Symbol name` (which will be used in the profile form as the shortcut that refers to the respective language term) as well as the symbol's expression in each installed language.
 
 ### Editing language symbols
 
@@ -43,13 +43,13 @@ The respective link `Edit words for xx` in the language list will display the la
 
 ### Adding a language
 
-To add a language to the system, click the respective button on the languages main page. You will have to provide a shortcut for that language (a two-letter code like en, de), the name of the language //in that language// (English, Deutsch), and the `base language` on which this new language should be based on. When the new language is created, it will basically be a copy of that `base language`, which you then can edit and change.
+To add a language to the system, click the respective button on the languages main page. You will have to provide a shortcut for that language (a two-letter code like en, de), the name of the language _in that language_ (English, Deutsch), and the `base language` on which this new language should be based on. When the new language is created, it will basically be a copy of that `base language`, which you then can edit and change.
 
-You have the option to go through all language symbols of the new language and change them, or to `import a language file` which will then fill the symbol expressions for the new language (see section [[Online configuration: Languages#Importing a language file|Importing a language file]]). 
+You have the option to go through all language symbols of the new language and change them, or to `import a language file` which will then fill the symbol expressions for the new language (see section [Importing a language file](Online-configuration%3A-Languages#importing-a-language-file)). 
 
 ### Deleting a language
 
-To delete a language, you click on the `Delete language` button on the languages main page. Then, you select the language which you want to delete. This cannot be the current language you are using, and it cannot be the admin or public standard language as configured in Options/[[Online configuration: System setup#General settings|General settings]]. Second, you select the language to which participants and experimenters which are currently using this language should be converted to. After a click on the button you will have to confirm the deletion of the language once more before it is (non-reversibly!) purged from the database.
+To delete a language, you click on the `Delete language` button on the languages main page. Then, you select the language which you want to delete. This cannot be the current language you are using, and it cannot be the admin or public standard language as configured in Options/[General settings](Online-configuration%3A-System-setup#general-settings). Second, you select the language to which participants and experimenters which are currently using this language should be converted to. After a click on the button you will have to confirm the deletion of the language once more before it is (non-reversibly!) purged from the database.
 
 ### Edit basic language settings
 On this page, you can change the language's name (in that language), and you can import or export a language file of this language as described below.
