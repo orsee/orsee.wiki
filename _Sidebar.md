@@ -93,6 +93,9 @@
   * **Installation**
     * [Prerequisites](Installation%3A-Prerequisites)
     * [Download and installation](Installation%3A-Download-and-installation)
+      * [General installation](Installation%3A-Download-and-installation#general-installation)
+      * [Git](Installation%3A-Download-and-installation#git)
+      * [Docker](Installation%3A-Download-and-installation#docker)
     * [The main configuration file](Installation%3A-The-main-configuration-file)
     * [Regular tasks (cron)](Installation%3A-Regular-tasks)
     * [Web server statistics](Installation%3A-Web-server-statistics)
