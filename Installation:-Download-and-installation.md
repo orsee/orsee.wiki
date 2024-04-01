@@ -28,7 +28,7 @@ If you upgrade your system from an older version of ORSEE, please refer to the f
 
 The file `install/CHANGELOG` keeps (loose) track of code and database changes between versions.
 
-### Github ###
+### Git ###
 
 An alternative to downloading the ORSEE zip package is using [git](https://git-scm.com) to clone the repository at [https://github.com/orsee/orsee/](https://github.com/orsee/orsee/). This also simplifies keeping ORSEE up-to-date, since you can easily switch to new ORSEE versions, etc.
 
