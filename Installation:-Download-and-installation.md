@@ -1,4 +1,6 @@
 
+### General installation ###
+
 The basic installation of ORSEE is straightforward:
   * Download, 
   * unpack, 
@@ -6,7 +8,7 @@ The basic installation of ORSEE is straightforward:
   * edit main configuration file, 
 and done. After that, you use the Online configuration to configure and customize your system.
 
-Download the systems' source code from GitHub (or go via the ORSEE website at http://www.orsee.org). Unpack the zipfile in your webservers' path. Then change to the `install` directory. Here you find the file `INSTALL.howto`, which gives you detailed instructions on how to install the system.
+Download the ORSEE source code from GitHub (or go via the ORSEE website at http://www.orsee.org). Unpack the zipfile in your webservers' path. Then change to the `install` directory. Here you find the file `INSTALL.howto`, which gives you detailed instructions on how to install the system.
 
 Normally, for a new installation you first have to create your MySQL database and to import the database structure from the file `install/install.sql` by typing 
 
@@ -25,3 +27,11 @@ If you upgrade your system from an older version of ORSEE, please refer to the f
   * When the database structure has been changed between the versions, install the new ORSEE system with a new database as described in this section. Then prepare the data import with Options/[Prepare data import](Installation%3A-Data-import-from-old-versions) (you will need "installer" privileges for that), and configure and run the data import script install/data_import.php. This script will read the data from your old database into the new database. For details, please refer to [Data import from old versions](Installation%3A-Data-import-from-old-versions).
 
 The file `install/CHANGELOG` keeps (loose) track of code and database changes between versions.
+
+### Github ###
+
+An alternative to downloading the ORSEE zip package is using [git](https://git-scm.com) to clone the repository at [https://github.com/orsee/orsee/](https://github.com/orsee/orsee/). This also simplifies keeping ORSEE up-to-date, since you can easily switch to new ORSEE versions, etc.
+
+### Docker ###
+
+If you are familiar with Docker: Mat Tolhurst has shared his [Docker image for ORSEE](https://github.com/matthewtolhurst/orsee-container).
