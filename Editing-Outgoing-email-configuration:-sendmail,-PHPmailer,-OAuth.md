@@ -77,11 +77,11 @@ The different fields in each array item mean the following:
 - `scopes`: optional override; for Google and Microsoft ORSEE uses provider default if empty
 - `tenant`: used for Microsoft endpoint construction (`common` as default)
 
+You can use the ORSEE configuration page `Options/Configure OAuth Tokens`
 
+### Google OAuth Setup walkthrough (tested)
 
-### Google OAuth Setup (tested)
-
-The OAuth walkthrough below is currently documented for Google because that flow has been tested end-to-end.
+The OAuth walkthrough below is currently documented for Google because that flow has been tested end-to-end. If anyone can document the setup with Microsoft, please be in touch.
 
 
 #### 1) Google Cloud setup
