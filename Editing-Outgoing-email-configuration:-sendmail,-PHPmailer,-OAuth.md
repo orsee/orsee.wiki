@@ -77,7 +77,7 @@ The different fields in each array item mean the following:
 - `scopes`: optional override; for Google and Microsoft ORSEE uses provider default if empty
 - `tenant`: used for Microsoft endpoint construction (`common` as default)
 
-You can use the ORSEE configuration page `Options/Configure OAuth Tokens`
+You can use the ORSEE configuration page `Options/Configure OAuth Tokens` to authenticate your ORSEE app/OAuth client and obtain a refresh token.
 
 ### Google OAuth Setup walkthrough (tested)
 
