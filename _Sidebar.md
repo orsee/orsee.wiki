@@ -97,7 +97,7 @@
       * [Git](Installation%3A-Download-and-installation#git)
       * [Docker](Installation%3A-Download-and-installation#docker)
     * [The main configuration file](Installation%3A-The-main-configuration-file)
-    * [Outgoing email configuration](Outgoing-email-configuration:-sendmail,-PHPmailer,-OAuth)
+    * [Outgoing email configuration](Installation%3A-Outgoing-email-configuration%3A-sendmail%2C-PHPmailer%2C-OAuth)
     * [Regular tasks (cron)](Installation%3A-Regular-tasks)
     * [Web server statistics](Installation%3A-Web-server-statistics)
     * [Styles](Installation%3A-Styles)
