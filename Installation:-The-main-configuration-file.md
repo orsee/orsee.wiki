@@ -61,7 +61,7 @@ If your MySQL database is hosted on a different server than the webserver and yo
 
 `date_default_timezone_set("MyContinent/MyCity")`: Since version 5.1.0, PHP requires the timezone to be explicitely set. You can set it system-wide in php.ini, and if you did you can uncomment this setting. But if you didn't (or you want ORSEE to use a different setting than the rest of the system, set it here. You find a list of all timezones that PHP recognizes here: http://php.net/manual/en/timezones.php
 
-### Email module setting
+### Incoming Email module setting
 
 If you wish to use the email module in ORSEE which retrieves emails from an external email account, then you have to set the access details here.
 
