@@ -1,8 +1,8 @@
 
 You need 
   * a webserver like **Apache**;
-  * **PHP** >= 5 installed to be interpreted by the webserver (`apache2-mod_php5`) and to be run on command line, with the following modules: GD module (`php5-gd`), MySQL module (`php5-mysql`), Multibyte string module (`php5-mbstring`);
-  * **MySQL** >=5 (I recommend the `community-server` version from Oracle);
+  * **PHP** >= 8 installed to be interpreted by the webserver (`apache2-mod_php5`) and to be run on command line, with the following modules: GD module (`php8-gd`), MySQL module (`php8-mysql`), Multibyte string module (`php8-mbstring`);
+  * **MySQL/MariaDB** >=8 ;
   * the **cron** daemon (available all unix/linux systems, you need a replacement on Windows systems); and
   * the **webalizer** log file analyzer (only needed if you want to analyze your server logs).
 
