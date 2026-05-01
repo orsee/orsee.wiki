@@ -9,6 +9,7 @@ For people using ORSEE, we provide extensive documentation for installing, confi
       * [General Features](Features#general-features)
       * [Technical Features](Features#technical-features)
     * [License](License)
+    * [Credits](Credits)
     * [Introduction to the system](Introduction-to-the-system)
   * **The participant view**
     * [Rules](Rules)
