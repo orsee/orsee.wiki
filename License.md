@@ -5,7 +5,7 @@ The license in full text:
 
 <code>
 
-    Copyright (c) 2003-2024 Ben Greiner (m@ilben.de)
+    Copyright (c) 2003-2026 Ben Greiner (m@ilben.de)
 
     Author(s): Ben Greiner
 
