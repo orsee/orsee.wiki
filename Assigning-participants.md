@@ -11,10 +11,13 @@ In the current version, the following query modules are implemented in ORSEE:
   * `No-show count`: condition on the number of no-shows, this is the essential statistic used in the reputation system; 
   * `Participation count`: condition on the number of previous experiment participations;
   * `Participant activity`: condition on the time a participant last enrolled in a session ("Last session enrolment"), updated her profile form data ("Last participant profile update"), registered for the database ("profile creation date"), or the closest of any of these dates ("Last activity");
-  * `Sub-subjectpool`: condition on the sub-subjectpool of participants; 
+  * `Profile update request`: condition on whether a participant has responded to a profile update request;
+  * `Auth migration status`: condition on whether a participant has migrated their profile to email/password authentication (only shown when ORSEE is in auth migration status);
+  * `Sub-subjectpool`: condition on the sub-subjectpool of participants;
   * `Interface language`: when you offer the ORSEE page in different language, you can condition here on the language the participant has chosen for their interface; 
-  * `Profile field`: for any `select_lang`, `radioline_lang`,`select_text`, `radioline` participant profile form field, you can condition on one or more values in this field;
+  * `Profile field`: for any `select_lang`, `radioline_lang`, `radioline_checkbox`, `select_text`, `radioline` participant profile form field, you can condition on one or more values in this field;
   * `Profile field`: for any `select_numbers` participant profile form field, you can compare the value in this field to a number of your choice;
+  * `Profile field`: for any `date` participant profile form field, you can compare the value in this field to a date of your choice;
   * `Prior participation - Experiment classes`: condition on the type(s) of experiments the subject has participated in before; 
   * `Prior participation - Experimenter`: condition on in which researcher's experiments the subject has participated in before; 
   * `Prior participation - Experiments`: condition on particular experiments the subject has participated in before;
