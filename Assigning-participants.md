@@ -7,7 +7,7 @@ To find the right set of conditions, just try to formulate an intact sentence by
 
 In the current version, the following query modules are implemented in ORSEE:
 
-  * `Profile text fields search`: freetext search in any `textline` and `textarea` participant profile form field (if enabled for the respective field, see section [Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form)), as well as in internal fields (participant_id, participant_id_crypt, remarks);
+  * `Profile text fields search`: freetext search in any `textline`, `textarea`, `email`, or `phone`-type participant profile form field (if enabled for the respective field, see section [Participant profile form](Online-configuration%3A-Participant-profile-fields#participant-profile-form)), as well as in internal fields (participant_id, participant_id_crypt, remarks);
   * `No-show count`: condition on the number of no-shows, this is the essential statistic used in the reputation system; 
   * `Participation count`: condition on the number of previous experiment participations;
   * `Participant activity`: condition on the time a participant last enrolled in a session ("Last session enrolment"), updated her profile form data ("Last participant profile update"), registered for the database ("profile creation date"), or the closest of any of these dates ("Last activity");
