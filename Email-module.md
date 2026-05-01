@@ -75,7 +75,7 @@ In Options/[General settings](Online-configuration%3A-System-setup#general-setti
 
 Note that the values in the last column actually don't play a role, since assignment to experiments is disabled. For `admin` types, all privileges can be set to 'Y'.
 
-Another policy might be to allow all users to read emails, but to assign emails to specific experimenters for processing and replying (like in a _ticketing_ system. (And whether the email is assigned to a particular experiment should not play a role.) A privileges setup for experimenters which achieves this would be:
+Another policy might be to allow all users to read emails, but to assign emails to specific experimenters for processing and replying, like in a _ticketing_ system. (And whether the email is assigned to a particular experiment should not play a role.) A privileges setup for experimenters which achieves this would be:
 
 <table>
 <tr><td></td><td>all</td><td>experiments</td><td>assigned</td></tr>
