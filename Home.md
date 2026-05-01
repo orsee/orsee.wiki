@@ -1,4 +1,4 @@
-This wiki serves as the user manual for the Online Recruitment System for Economic Experiments (ORSEE), version ORSEE 3.0.0 and above.
+This wiki serves as the user manual for the Online Recruitment System for Economic Experiments (ORSEE), version ORSEE 3.4.0 and above.
 
 For people interested in contributing, we provide developer instructions: [[Coding Style|Coding-style]], [[Branching, contributing and releases|Branching,-contributing-and-releases]], [[Code contributing manual|Code-contributing-manual]].
 
