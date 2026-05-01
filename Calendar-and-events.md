@@ -4,6 +4,8 @@ The calendar in the experimenter area provides more information than the calenda
 
 In the calendar, the sessions of different experiments are presented in different colors, which can be configured in Options/[Colors](Online-configuration%3A-System-setup#colors).
 
+Using the select dropdowns at the top of the page, you can filter the displayed sessions by laboratory or experimenter.
+
 ### Event bookings
 
 In addition to session bookings (which happen automatically by scheduling a session), you may want to book the lab for other purposes, for example meetings, software tests, maintenance, or even experiments that are not organized with the help of ORSEE. A click on `Make non-experimental laboratory booking` allows you to do that. You fill in the following fields:
