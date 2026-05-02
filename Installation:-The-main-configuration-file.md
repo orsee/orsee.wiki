@@ -93,7 +93,7 @@ For a HTTPS server, use:
 
 ### Stop site, tracking, debugging
 
-`$settings__stop_admin_site`: Stating here `y` allows nobody to access the system's administration area via a web browser. This may be useful if you do manual database changes or upgrades and you want to prevent anybody from changing any data in the system.
+`$settings__stop_admin_site`: Stating `y` here allows nobody to access the system's administration area via a web browser. This may be useful if you do manual database changes or upgrades and you want to prevent anybody from changing any data in the system.
 
 `$settings__disable_orsee_tracking`: ORSEE includes a small tracking function which accesses www.orsee.org once per day (via the regular task functions) and tells orsee.org where the page is located and which version you are using. Other than that no information is transferred. This helps to keep track of active ORSEE installations. If you don't like this, you can set this to `y` and the tracking will be disabled.
 
@@ -131,7 +131,7 @@ The following settings are only used if `$settings__mail_transport` is set to `p
 
 `$settings__phpmailer_debug`: Set this to `y` to enable PHPMailer debug output. This is only useful for testing mail server settings and should not be enabled on a production system.
 
-`$settings__phpmailer_smtp_oauth_identities`: If `$settings__phpmailer_smtp_auth_type` is set to `oauth2`, then PHPMailer will use OAuth2 authentication. This array allows you to define one or more sender identities. The keys are sender email addresses, or `*` as a fallback identity. For each identity, you can set the OAuth2 provider, identity, client ID, client secret, refresh token, token endpoint, scopes, and tenant information. Usually, you will only need one identity for the main sender email address used in ORSEE.
+`$settings__phpmailer_smtp_oauth_identities`: If `$settings__phpmailer_smtp_auth_type` is set to `oauth2`, then PHPMailer will use OAuth2 authentication. This array allows you to define one or more sender identities. The keys are sender email addresses, or `*` as a fallback identity. For each identity, you can set the OAuth2 provider, identity, client ID, client secret, refresh token, token endpoint, scopes, and tenant information. Usually, you will only need one identity for the main sender email address used in ORSEE. For further details, see [[Outgoing email configuration |Installation%3A-Outgoing-email-configuration%3A-sendmail%2C-PHPmailer%2C-OAuth]]
 
 All other configurations can be completed within the administration area of the system.
 
