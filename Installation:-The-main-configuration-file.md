@@ -131,7 +131,7 @@ The following settings are only used if `$settings__mail_transport` is set to `p
 
 `$settings__phpmailer_debug`: Set this to `y` to enable PHPMailer debug output. This is only useful for testing mail server settings and should not be enabled on a production system.
 
-`$settings__phpmailer_smtp_oauth_identities`: If `$settings__phpmailer_smtp_auth_type` is set to `oauth2`, then PHPMailer will use OAuth2 authentication. This array allows you to define one or more sender identities. The keys are sender email addresses, or `*` as a fallback identity. For each identity, you can set the OAuth2 provider, identity, client ID, client secret, refresh token, token endpoint, scopes, and tenant information. Usually, you will only need one identity for the main sender email address used in ORSEE. For further details, see [[Outgoing email configuration |Installation:-Outgoing-email-configuration:-sendmail,-PHPmailer,-OAuth]]
+`$settings__phpmailer_smtp_oauth_identities`: If `$settings__phpmailer_smtp_auth_type` is set to `oauth2`, then PHPMailer will use OAuth2 authentication. This array allows you to define one or more sender identities. The keys are sender email addresses, or `*` as a fallback identity. For each identity, you can set the OAuth2 provider, identity, client ID, client secret, refresh token, token endpoint, scopes, and tenant information. Usually, you will only need one identity for the main sender email address used in ORSEE. For further details, see [[Outgoing email configuration |Installation:-Outgoing-email-configuration:-sendmail,-PHPmailer,-OAuth]].
 
 All other configurations can be completed within the administration area of the system.
 
