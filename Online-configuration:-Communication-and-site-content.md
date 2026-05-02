@@ -99,4 +99,4 @@ Technically, when ORSEE loads the invitation email page and no email text exists
 
 `Frequently Asked Questions` sections (FAQs) are commonly used to reduce the email support traffic to users. The FAQs and their answers you create in section Options/FAQs are shown in the FAQ section at the public area of ORSEE.
 
-The overview shows the questions in all languages, and the number of persons who voted that this FAQ answered their question. In the public area the questions are sorted by this criterium. On the creation/edit page for a FAQ you simply fill in the question and the answer to it, for all languages installed.
+The overview shows the questions in all languages, and the number of persons who voted that this FAQ answered their question. In the public area the questions are sorted by this criterium. On the creation/edit page for a FAQ you simply fill in the question and the answer to it, for all languages installed. You can use simple rich-text formatting (see TBA) in the FAQ answers.
