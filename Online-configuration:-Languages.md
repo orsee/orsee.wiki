@@ -55,23 +55,23 @@ To delete a language, you click on the `Delete language` button on the languages
 ### Edit basic language settings
 On this page, you can change the language's name (in that language), and you can import or export a language file of this language as described below.
 
-In addition, you can enter the code for the language icon in base64 format. The icon is used on the public main page when showing the list of available languages. The code is basically the language file, transformed into text using base64 encoding.
+You can also declare a language as being right-to-left (RTL). For an RTL language, output as well as input fields will be displayed right-to-left. Exceptions are items like numbers or email addresses. Not that you will still have to configure date and time formatting for your RTL language - this is not reversed automatically. 
 
-When you create a new language, you might want to put the code here for the respective flag icon. For convenience, as set of flag icons and their base64 encoding can be found here: http://www.orsee.org/flags/ . Make sure to copy the code exactly as is.
+In addition, you can choose a flag for the language. ORSEE makes a first guess based on the language shortcut, but you can assign any flag. If you do not like flags displayed next to a language name, you can disable them in Options/[General settings](Online-configuration%3A-System-setup#general-settings).
 
 ### Exporting a language file
 
 The language export page presents you a link from which you can download an ORSEE-specific `language file` of the selected language. You download and save the file by a right-click and then choosing 'Save link as ...'.
 
-The format of the ORSEE language file is simple: It contains the symbol's names and values. Lines and variables are separated by unique terms. The file is base-64 encoded to allow compatibility with all operation systems.
+The format of the ORSEE language file is simple: It contains the symbol's names and values, as a JSON-encoded array. 
 
 **Important note:** This function exports: 
-  * language symbols (as defined in `Edit words for xx`), 
+  * language symbols (as defined in `Edit words for xx`),
+  * localized date/time formats (see Options/Date and time formatting)
   * email templates, 
-  * default texts
 
 It does **not** export other multi-lingual terms which are laboratory-specific, such as
-  * public content,
+  * public content/richtext pages,
   * laboratory names and addresses, 
   * subject pool names and descriptions, 
   * experiment type names, 
@@ -85,7 +85,7 @@ It does **not** export other multi-lingual terms which are laboratory-specific, 
 The language import dialog gives you three options: to update your language, to upgrade it, and to do both at once.
 
   * `Updating` means that that only language symbols already defined in the system will be imported. Existing terms will be overwritten. Use this to install a new language on this system.
-  * The `Upgrading` option is provided to ease the upgrade to a new  ORSEE version. It will keep any symbols that are already defined in your system as they are, they will **not** be overwritten. This option will only install language symbols that do not exists yet in your system or are empty on your system. 
+  * The `Upgrading` option is provided to ease the upgrade to a new  ORSEE version. It will keep any symbols that are already defined in your system as they are, they will **not** be overwritten. This option will only install language symbols that do not exist yet in your system or are empty on your system. 
   * `Both at once`. The third option is a combination of the two options above: it installs new symbols **and** overwrites existing ones. Use this when upgrading the system and at the same time installing a new language.
 
 In addition to the import option, you can select the filename of the new language file on your local computer that will be uploaded. After a successful import the system will tell you how many existing language symbols have been updated and how many new language symbols have been installed.
