@@ -82,6 +82,8 @@ It does **not** export other multi-lingual terms which are laboratory-specific, 
 
 ### Importing a language file
 
+In ORSEE 3.4.0 we changed the language export format from a custom encoding to JSON. The importer will read both the legacy custom format and the newer JSON format.
+
 The language import dialog gives you three options: to update your language, to upgrade it, and to do both at once.
 
   * `Updating` means that that only language symbols already defined in the system will be imported. Existing terms will be overwritten. Use this to install a new language on this system.
