@@ -1,51 +1,51 @@
-
 ### General settings
 
-You find the general options page in the section Option/General settings. It should be sufficient if you edit these settings once - when you install or upgrade the software. Beware that all of these settings have an impact on the system's functions and appearance.
+You find the general options page in the section Options/General settings. It should be sufficient if you edit these settings once - when you install or upgrade the software. Beware that all of these settings have an impact on the system's functions and appearance.
 
-Most settings are pretty self-explanatory. The following list contains further information only one some items:
+Most settings are pretty self-explanatory. The following list contains some more information on selected settings.
 
 #### Languages
-  * `Administrator Standard Language`: Choose here the standard language for the administration area. Registered admin users might choose their own language in their user profile (from the list of installed languages).
+
+  * `Administrator Standard Language`: Choose the standard language for the administration area. Registered admin users can choose their own language in their user profile (from the list of installed languages).
   * `Public Standard Language`:  The public standard language is the language which will be used for the public pages when visitors and subjects browse to your site. The public standard language must be made available on public pages and as participant language (see section [Edit basic language settings](Online-configuration%3A-Languages#edit-basic-language-settings)).
 
+#### Display settings
+
+  * `Stop public site`: If you set this to 'yes' then visitors of the public/subject area of ORSEE will be redirected to an error page stating that the system is currently under temporary maintenance. However, you can still log in as an administrator, and being logged in as admin you can still visit the subject area. Thus, this feature might be useful when you are working on the configuration and database and want to test the public site before enabling it again.
+  * `Style for Public Area`:  Choose here the style for the publicly accessible pages of your ORSEE installation. The list of styles is taken from the `/styles` directory. See section [Styles](Installation%3A-Styles) on how to install and edit a style.
+  * `Menu mode for Public Area`: The menu style in the public area. Choose between "vertical" (menu on the left side, resp. the right side in RTL mode), "horizontal static" (menu on the top below the mast head, all menu items shown), or "horizontal dynamic" (menu on the top, with submenu items only appearing when mouse moves over main menu items).
+  * `Style for Administration Area`: Select the style which should be used in the administration area.
+  * `Menu mode for Administration Area`: Select the menu mode for the administration area.
+  * `Participant profile rendering mode`: This setting is only there for migration purposes, allowing you to still use the legacy html-table based template for the participant form for a while until you have configured the structured participant profile form (standard from ORSEE 3.4.0).
+  * `Enable shimmer glimmer effect on header hover?`: Whether there is a nice shimmer effect on the mast head when moving the mouse over it.
+  * `First part of each page's title tag (and footer title for mobile pages)?`: This is the first part in the title tag of each html page of the system. For example, if it is set to 'ORSEE', then the title for the options main page is 'ORSEE: options', which will appear on browser title and tabs on the user's computer.
+  * `Duration of toast messages (milliseconds)`: Some messages, in particular in the public area after signing up or cancelling a session, are shown as a temporary overlay message ("toast"). Here you can set after how many milliseconds the toast message should disappear. 
+  * `Hide language flag icons on public main page language switch?`: You can hide the flag icons next to the languages displayed on the public main page if you do not like them.
+  * `Display language selector in public menu?`: Additionally to the public main page, you can display a language select-dropdown on the bottom (vertical) or the right (horizontal) of the menu.
+
 #### Email configuration
+
   * `System support email address`: Fill in here the email-address for your system. This address will be used as the sender address for all emails sent by the system (except if overridden for a particular experiment, see next option) and as contact/support address. Thus, make sure this is a valid email address and you have access to the account.
-  * `Allow experimenters to change the sender email address for their experiments?`: If this is enabled, experimenters can enter a different sender address for emails related to their experiment on the experiment creation page. If you want al emails from the recruitment system coming from your support email address, then disable this.
-  * `Type of sending emails`: On web servers which have no DNS entry, i.e. are only known by their IP address, the original PHP mail function (our `direct` method her) sometimes does not work because it does not set a valid so-called 'envelope sender address'. When this problem arises, you can ask ORSEE to try to directly use the sendmail function of your system (here called `indirect`, note that this can only work on unix/linux systems). So, first try to send emails with this option set to 'direct'. If that does not work, try 'indirect'.
-  * `If indirect: path to sendmail program/wrapper?`: When using the `indirect` type of email sending (see above), we need the path to the sendmail program/wrapper on your system. On Linux servers the program is usually located in `/usr/sbin/sendmail`. If not, you may find out with the command `locate sendmail`.
+  * `Allow experimenters to change the sender email address for their experiments?`: If this is enabled, experimenters can enter a different sender address for emails related to their experiment on the experiment creation page. If you want all emails from the recruitment system coming from your support email address, then disable this.
+  * `Type of sending emails`: This only applies if you have set $settings__mail_transport="mail" on `config/settings.php`. On web servers which have no DNS entry, i.e., are only known by their IP address, the original PHP mail function (our `direct` method her) sometimes does not work because it does not set a valid so-called 'envelope sender address'. When this problem arises, you can ask ORSEE to try to directly use the sendmail function of your system (here called `indirect`, note that this can only work on unix/linux systems). So, first try to send emails with this option set to 'direct'. If that does not work, try 'indirect'.
   * `Number of emails sent from mail queue on each processing`: ORSEE's internal mail queue is processed regularly by a regular system task. Fill in here the number of e-mails which should be sent on each processing. See also the sections on [Regular tasks](Online-configuration%3A-System-setup#regular-tasks) and [Mail queue](Mail-queue).
   * `Bcc all outgoing emails to an email address?`: Enabling this option allows you to blind-carbon-copy an email address on any outgoing email communication. This may be used for monitoring purposes, for example you could have a Gmail account as a catch-all for all communication, which you cans search when needed.
   * `Address which to bcc`: The address which should be bcc-ed. Multiple addresses can be added by separating them by commas.
-  * `Enable module to receive emails within ORSEE?`: Whether you want to enable the email module. See section [Email module](Email-module).
-  * `Email module: Delete emails from server after retrieval (strong recommendation: yes)?`: See section [Email module](Email-module).
-  * `Email module: Allow to assign emails to experimenters?`: See section [Email module](Email-module).
-
-#### Display settings
-  * `Stop public site`: If you set this to 'yes' then visitors of the public/subject area of ORSEE will be redirected to an error page stating that the system is currently maintained. However, when you are logged in as an administrator you are still allowed to visit the subject area. Thus, this feature might be useful when you are working on the database or are installing/upgrading.
-  * `Style for Public Area`:  Choose here the style for the publicly accessible pages of your ORSEE installation. The list of styles is taken from the `/styles` directory. See section [Styles](Installation%3A-Styles) on how to install and edit a style.
-  * `Style for Administration Area`: Select the style which should be used in the administration area.
-  * `First part of each page's title tag?`: This is the first part in the title tag of each html page of the system. For example, if it is set to 'ORSEE', then the title for the options main page is 'ORSEE: options', which will appear on browser title and tabs on the user's computer.
-  * `Participant calendar: Hide public experiment name?`: In the public calendar, you might want to hide the public experiment name. For example, you might fear that your subjects talk to each other about their experience in a specific experiment. When hiding the experiment name (and simultaneously choosing just one background color for all experiments, see section [Colors](Online-configuration%3A-System-setup#colors)), participants cannot learn from the calendar whether they participate in the same experiment or in different ones.
-  * `Should ORSEE show ...`: With these switches you can enable the following pages in the public section of your ORSEE installation: rules, privacy policy, calendar,  FAQs, legal notice/impressum and contact.
-  * `Include "sign up until ...` in session list in invitation email?`: This setting determines whether the enrollment deadline is listed along each session date in the session lists included in experiment invitation emails.
-  * `Include "sign up until ...` in session list on enrollment webpage?`: The same, but for the actual enrollment webpage. If you don't want enrollment deadlines included, set to `no`.
-  * `Include weekday in session date where-ever displayed?`: If enabled, this will include the weekday in the session date, wherever it is displayed.
-
-#### Extra features
-  * `Enable ethics approval module?`: Allow users to enter details for an ethics approval for an experiment. See also Section [Creating an experiment](Creating-an-experiment).
-  * `Enable payment tracking module?`: Allow users to enter and track payments, see section [Payment module](Payment-module) for details.
-  * `Enable the "rules" checkbox in participant profiles and session participant lists?`: If you want to track whether participants have signed the lab rules, enable this feature here. The idea behind this is a lab policy that requires subjects to personally sign a copy of the laboratory rules, and to track these signatures in participants list.
-  * `Allow to add participant numbers to non-ORSEE-experimental laboratory bookings?`: Whether it is possible to add participant numbers to events created in the calendar, for example for experiments that take place in the lab but are not organized with ORSEE. See also section [Calendar and events](Calendar-and-events).
 
 #### Participant system registration settings
+
   * `Default registration subject pool?`: Select here the default subject pool out of your configured sub-subjectpools. (This is merely a catch-all  and will usually not be needed. Typically, when more than one subjectpool is configured then the subject self-selects, and if only one subjectpool is configured then that is automatically applied. See also section [Sub-subjectpools](Online-configuration%3A-Laboratory-setup#sub-subjectpools).
   * `Do subjects have to accept the lab rules when enrolling?` and `Do subjects have to accept the privacy policy when enrolling?`: Determines whether a person who [registers with the recruitment database](Subject-pool-registration) has to accept the laboratory rules and/or privacy policy. If both are set to `no`, then the rules acceptance page in the registration process will not be shown at all.
+  * `Hide subscriptions field in participant form if only one experiment type is available?`: If only one experiment type is available to a chosen subjectpool, then ORSEE can hide the "I want to enroll for experiment types ..." section of the participant profile form. If not set, then participants must acknowledge their enrollment by ticking the experiment type box even if there is only one experiment type.
 
 #### Experiment enrollment settings
 
   * `Eligible assigned subjects can only enroll after having received an invitation email?`: This setting determines whether subjects are able to enroll for `live` sessions as soon as they are made eligible for the experiment (this was the standard in ORSEE<3.0) or whether they should only be able to enroll once an invitation email has been sent to them.
-  * `Enable special enrollment page for mobile devices?`: Whether, when subjects access the session enrollment page from their mobile device, they should be redirected to a mobile version of the enrollment page (`yes`) or should receive the standard page (`no`).
+  * `Show expired sessions in sessions list of experiment?`: Whether the public enrollment page should show experiment sessions for which the enrollment period has already expired.
+  * `Show full sessions in sessions list of experiment?`: Whether the public enrollment page should show experiment sessions which already have the required number of participants and are thus full.
+  * `Include "sign up until ...` in session list in invitation email?`: This setting determines whether the enrollment deadline is listed along each session date in the session lists included in experiment invitation emails.
+  * `Include "sign up until ...` in session list on enrollment webpage?`: The same, but for the actual enrollment webpage. If you don't want enrollment deadlines included, set to `no`.
+  * `Include weekday in session date where-ever displayed?`: If enabled, this will include the weekday in the session date, wherever it is displayed.
   * `Allow experimenters to add public note to experiments (displayed on participant enrollment page)?`: See section [Creating an experiment](Creating-an-experiment).
   * `Allow experimenters to add public note to sessions (displayed on participant enrollment page)?`: See section [Creating sessions](Creating-sessions).
   * `Allow experimenters to customize session reminder emails for their experiments?` and `Allow experimenters to customize enrollment confirmation emails for their experiments?`: See section [Inviting participants](Inviting-participants).
@@ -55,29 +55,52 @@ Most settings are pretty self-explanatory. The following list contains further i
   * `If yes: Participation status to be assigned to subjects who canceled their session enrollment`: The participation status to which the subject is set after cancellation. Basically you have two options: 1) You could choose `Not set`. This implies that the subject is "thrown back into the pool" and are able to enroll for other sessions of the same experiment (or even the same session). 2) You create a [participation state](Online-configuration%3A-Laboratory-setup#experiment-participation-states) `self-cancelled` and select that here. This implies that the subject will not be able to enroll in other sessions of the same experiment.
 
 #### Automated no-show warnings and exclusions
+
   * `Send warning email on no-show?`: State here whether warning emails should be sent to subjects who did not show up at an experimental session. To make that work you will also have to enable the corresponding regular task (see section [Regular tasks](Online-configuration%3A-System-setup#regular-tasks)). The email template can be edited in Options/[Email templates](Online-configuration%3A-Communication-and-site-content#email-templates).
   * `Exclusion Policy: Max. Number of No-Shows`: This is the threshold of no-shows after which a subject is excluded from further experiment participations. The number stated here used in warning emails and and when testing for automated exclusion (see also [Reputation system](Reputation-system)).
   * `Automatically exclude participants after max no-shows?`: State here whether participants should be automatically excluded once they reached the no-show threshold above. You have to enable the corresponding regular task for this (see section [Regular tasks](Online-configuration%3A-System-setup#regular-tasks)).
   * `Participant status to be assigned to excluded subjects`: Choose the participant status to which an excluded participant should be assigned to. See also section [Participant states](Online-configuration%3A-Laboratory-setup#participant-states).
   * `Inform excluded participants about automatic exclusion?`: If participants who are excluded due to the automated reputation system should be informed by an email about their exclusion, choose `yes` here. The email template can be edited in Options/[Email templates](Online-configuration%3A-Communication-and-site-content#email-templates).
-  * `Restrict calculation of no-shows to sessions after a certain date?` and `If yes, use this date`: The above options allow to deal with no-shows: you can send automatic warning emails, and automatically exclude participants from further participation if their no-show count reaches a certain threshold. However, when changing your rules or migrating to a new rule, you may want to count no-shows only from a specific date on. These to settings allow you to enable and set a first date from which on no-shows will be counted. 
+  * `Restrict calculation of no-shows to sessions after a certain date?` and `If yes, use this date`: The above options allow to deal with no-shows: you can send automatic warning emails, and automatically exclude participants from further participation if their no-show count reaches a certain threshold. However, when changing your rules or migrating to a new rule, you may want to count no-shows only from a specific date on. These to settings allow you to enable and set a first date from which on no-shows will be counted.
 
 #### Admin authentication related settings
+
   * `Allow restriction of experiment page access to experimenters?`: ORSEE allows that experiment owners can restrict the access to experiment-relevant pages to experiment owners. Only users who have the corresponding user right (e.g., system administrators) may override this. You may enable or disable the possibility to restrict experiment access here.
   * `If restriction enabled: Should a new experiment be restricted by default?`: Per default, access is unrestricted to allow for free exchange. However, as a lab policy you can change this default for new experiments to `restricted` (which then can be overridden by the experimenter).
+  * `Force left-to-right input field for admin login username?`: Whether the username should be a left-to-right input field even for a right-to-left language.
+  * `Force left-to-right input field for admin login password?`: Whether the password should be a left-to-right input field even for a right-to-left language.
   * `Regular expression for admin passwords`: In this field, enter the perl regular expression that should be applied as a password strength check to users passwords. Remember that users can access a lot of data, so their passwords should be sufficiently strong. A description of the syntax can be found here: http://php.net/manual/en/reference.pcre.pattern.syntax.php
   * `Require new password to be different from old password?`: If set to `yes`, then whenever a user changes her password the new password must be different from the old password.
   * `Maximum number of failed admin logins before admin account is locked?` and `Number of minutes to lock account until another login attempt is allowed?`: This is a security feature protecting against brute-force-attacks on the admin user login (which try out many possible passwords). After a number of failed logins an account will be locked for a number of minutes before a new login attempt can be tried.
-  * `Disable auto-submit on admin login form?`: In some internet browsers that offer an autofill feature for user names and passwords, the form is automatically submitted. This may interfere with ORSEE's convenience feature of automatic submission the form once the password is entered. In particular when the password is wrong, this may result in repeated automatic submission of the wrong password and in deactivation of the user's ORSEE account. This setting allows to disable the auto-submit feature in the login form in ORSEE.
 
-#### Subject security and privacy related settings
+#### Participant authentication related settings
+
   * `How should subjects authenticate with the system?`: Please see section [Subject authentication](Online-configuration%3A-System-setup#subject-authentication) for a detailed description of this setting.
+  * `Force left-to-right input field for participant login password?`: Whether the password should be a left-to-right input field even for a right-to-left language. (Usernames are emails, and thus always left-to-right.)
   * `Regular expression for participant passwords`: If the subject authentication is set to `email address and password` (or to `migration`), then subjects will need to choose a password upon registration with the system. This regular expression is applied as a password strength check to users passwords. A description of the syntax can be found here: http://php.net/manual/en/reference.pcre.pattern.syntax.php
   * `Maximum number of failed participant logins before profile is locked?` and `Number of minutes to lock participant account until another login attempt is allowed?`: This is a security feature protecting against brute-force-attacks on the participant account (which try out many possible passwords). After a number of failed logins an account will be locked for a number of minutes before a new login attempt can be tried.
 
+#### Calendar
+
+  * `Participant calendar: Hide public experiment name?`: In the public calendar, you might want to hide the public experiment name. For example, you might fear that your subjects talk to each other about their experience in a specific experiment. When hiding the experiment name (and simultaneously choosing just one background color for all experiments, see section [Colors](Online-configuration%3A-System-setup#colors)), participants cannot learn from the calendar whether they participate in the same experiment or in different ones.
+  * `Participant calendar: Hide "planned" sessions?`: Whether experiment sessions that are in status `planned` should be hidden in the public calendar.
+  * `Allow to add participant numbers to non-ORSEE-experimental laboratory bookings?`: Whether it is possible to add participant numbers to events created in the calendar, for example for experiments that take place in the lab but are not organized with ORSEE. See also section [Calendar and events](Calendar-and-events).
+
+#### Extra features
+
+  * `Enable ethics approval module?`: Allow users to enter details for an ethics approval for an experiment. See also Section [Creating an experiment](Creating-an-experiment).
+  * `Enable payment tracking module?`: Allow users to enter and track payments, see section [Payment module](Payment-module) for details.
+  * `If payment module enabled: Include payments in participant's history?`
+  * `Enable module to receive emails within ORSEE?`: Whether you want to enable the email module. See section [Email module](Email-module).
+  * `Email module: Delete emails from server after retrieval (strong recommendation: yes)?`: See section [Email module](Email-module).
+  * `Email module: Allow to assign emails to experimenters?`: See section [Email module](Email-module).
+  * `Enable the "rules" checkbox in participant profiles and session participant lists?`: If you want to track whether participants have signed the lab rules, enable this feature here. The idea behind this is a lab policy that requires subjects to personally sign a copy of the laboratory rules, and to track these signatures in participants list.
+
 #### Diverse settings
-  * `Path to server log file (access.log)?`: To deliver web usage statistics for your ORSEE system, we need the path to your webserver's access_log file. The file properties need to be set such that the file is readable for the user account your cron job for regular tasks is running under (the PHP code of ORSEE is executed by the cron job, and that code executes the `webalizer` program which in turn reads the `access_log` file). If in doubt, ask your web server administrator.
-  * `Upload max size in bytes?`: Enter the maximum allowed size for uploaded files, in bytes (so a MB is 1048576 (=1024*1014) Byte). Note that the file size might be further restricted by your local webserver and PHP configuration.
+
+  * `Session timeout for administrators and participants (minutes)?`: The http session timeout for logged-in users. After this time of inactivity, users may need to log in again because their session expired.
+  * `Path to server log file (access.log)?`: Only needed when using `webalizer`. To deliver web usage statistics for your ORSEE system, we need the path to your webserver's access_log file. The file properties need to be set such that the file is readable for the user account your cron job for regular tasks is running under (the PHP code of ORSEE is executed by the cron job, and that code executes the `webalizer` program which in turn reads the `access_log` file). If in doubt, ask your web server administrator.
+  * `Upload max size in bytes?`: Enter the maximum allowed size for uploaded files, in bytes (so one MB is 1048576 (=1024*1014) Byte). Note that the file size might be further restricted by your local webserver and PHP configuration.
   * `Emailed PDF Calendar: Number of months included?`: Choose the number of months (current plus future months) which should be included in the calendar  that is regularly sent out by e-mail to subscribed administrators.
   * `When exporting ORSEE calendar: How many months should we go back?` and `... into the future`: When the ORSEE [calendar](Calendar-and-events) is exported for import in other calendar applications, the system produces a file with events. The question is which events should be included. You define this here by choosing which calendar months should be exported, from a certain number of moths before the current date until a certain date in the future.
 
@@ -95,11 +118,6 @@ On the page Options/Default Values you may configure all values preselected in i
   * `PDF Calendar: table entry font size?`: The font size of the calendar entries in the PDF version of the experiment calendar.
   * `PDF Participant list: title font size?`: The font size of the title in the PDF versions of participant lists.
   * `PDF Participant list: table entry font size?`: The font size of the row text in the PDF versions of participant lists.
-
-`Multipickers` are the javascript/css-rich form elements that are used throughout ORSEE whenever multiple items can be selected (e.g. in the query tool, an experiment, session, and event creation pages, etc.). Each multipicker has a little icon next to it that allows to quickly select an item from a popup. Whether the popup will fit on the screen will depend on the text size of the largest item as well as the number of columns used for the popup list. Here you can select the number of columns applied to different items.
-  * `Multipicker list of experimenters: max number of columns?`
-  * `Participant query: Multipicker list of experiment classes: number of columns?`
-  * `Participant query: Multipicker list of other experiments: number of columns?`
 
   * `Participant query: default size of random subset?`: For the random recruitment ORSEE selects only a subset of participants. Fill in here the default size of the subset shown in the query form.
   * `Participant query: Number of saved queries to show in query form when ...`: The query tool used in participant searches and for assignment of subjects to experiments allows to load previously saved queries. State here how many recent queries the `Load saved query` dropdown should include, for query tools displayed when searching for active participants, searching for all participants, assigning new participants, and de-assigning participants.
@@ -125,11 +143,10 @@ On the page Options/Default Values you may configure all values preselected in i
   * `Experiment Session: send session reminder email: steps for hours before session?`: In which steps the number of hours for the session reminder should be shown on the session edit page?
   * `Experiment Session: send session reminder email: default hours before session?`: Fill in here the default time for sending session reminders (in hours before session).
 
-  * `Experiment Session: "session start"-field: years backward?`: On the session creation page you have to specify the time of the session, including the year. Since we cannot show all years since 0 B.C., state here the number of years the list should go backward from the current year.
-  * `Experiment Session: "session start"-field: years forward?`: State here the number of years the list should go forward from now.
-
   * `General mail queue display: number of entries per page`: How many emails should be shown per page when browsing the general mail queue? See also section [Mail queue](Mail-queue).
-  * `Experiment mail queue display: number of entries per page`: How many emails should be shown per page when browsing an experiment-specific mail queue? 
+  * `Experiment mail queue display: number of entries per page`: How many emails should be shown per page when browsing an experiment-specific mail queue?
+  * `Email module display: number of entries per page`
+
 
 
 ### Colors
