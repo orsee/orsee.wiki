@@ -84,7 +84,7 @@
       * [Edit basic language settings](Online-configuration%3A-Languages#edit-basic-language-settings)
       * [Exporting a language file](Online-configuration%3A-Languages#exporting-a-language-file)
       * [Importing a language file](Online-configuration%3A-Languages#importing-a-language-file)
-    * [Participant profile fields and layout](Online-configuration%3A-Participant-profile-fields-and-layout)
+    * [Profile fields and layout](Online-configuration%3A-Participant-profile-fields-and-layout)
       * [Introduction](Online-configuration%3A-Participant-profile-fields-and-layout#introduction)
       * [Participant profile fields](Online-configuration%3A-Participant-profile-fields-and-layout#participant-profile-fields)
       * [Structured profile layout](Online-configuration%3A-Participant-profile-fields-and-layout#structured-participant-profile-layout)
