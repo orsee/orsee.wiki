@@ -5,6 +5,7 @@ ORSEE allows you to install as many languages as you like. The standard language
 
 Languages are maintained in a huge table in the ORSEE database. Particularly, (almost) every human-readable output of the system is retrieved from this table, which includes e-mail templates and site content. Thus, any emails, default texts, help texts, any public content, laboratory names and addresses, subject pool names and descriptions, experiment type names, experiment class names, the participant profile with all its fields, and FAQs are all multilingual, i.e. have to be defined for all installed languages of the system. (You do this on the specific configuration pages of these items.)
 
+ORSEE supports right-to-left (RTL) languages. When you mark a language as RTL (on Options/Languages/Edit basic settings), then output as well as input fields will be displayed right-to-left. Exceptions are items like numbers or email addresses. Not that you will still have to configure date and time formatting for your RTL language - this is not reversed automatically. 
 
 ### Date and time formatting
 
