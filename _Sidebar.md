@@ -87,7 +87,7 @@
     * [Participant profile fields and layout](Online-configuration%3A-Participant-profile-fields-and-layout)
       * [Introduction](Online-configuration%3A-Participant-profile-fields-and-layout#introduction)
       * [Participant profile fields](Online-configuration%3A-Participant-profile-fields-and-layout#participant-profile-fields)
-      * [Structured participant profile layout](Online-configuration%3A-Participant-profile-fields-and-layout#structured-participant-profile-layout)
+      * [Structured profile layout](Online-configuration%3A-Participant-profile-fields-and-layout#structured-participant-profile-layout)
       * [Items for profile fields](Online-configuration%3A-Participant-profile-fields-and-layout#items-for-profile-fields)
       * [Bulk anonymization fields](Online-configuration%3A-Participant-profile-fields-and-layout#fields-to-anonymize-in-anonymization-bulk-action)
       * [Legacy profile form template](Online-configuration%3A-Participant-profile-fields-and-layout#legacy-profile-form-template)
