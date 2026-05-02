@@ -85,18 +85,52 @@ These fields are always available and cannot be deleted. Their type and core beh
 
 The most important field types are:
 
-* `select_lang`: A select dropdown whose options are configured as localized language items. This is recommended for most single-choice categorical fields.
+* `select_lang`: A select dropdown whose options are configured as localized language items.
 * `radioline_lang`: A radio-button list whose options are configured as localized language items.
 * `checkboxlist_lang`: A checkbox list whose options are configured as localized language items. Multiple values can be selected.
-* `select_numbers`: A select dropdown with numeric values. You can define start value, end value, step size, and whether values should be shown in reverse order.
+* `select_numbers`: A select dropdown with numeric values.
 * `textline`: A single-line text input.
 * `email`: An email input. Values are validated as email addresses. This field type can also be used for secondary email fields.
 * `phone`: A phone-number input with country picker.
 * `textarea`: A larger free-text input.
-* `date`: A date field with date picker. It can store a full date, month and year, or year only.
-* `boolean`: A yes/no field. It can be rendered either as a checkbox or as a yes/no switch.
+* `date`: A date field with date picker.
+* `boolean`: A yes/no field.
 
 `select_list` and `radioline` are legacy field types. They are kept for backward compatibility with old ORSEE installations. Do not use them for new fields; use `select_lang` or `radioline_lang` instead. You can convert them at any time to select_lang and radioline_lang, respectively.
+
+
+#### Type-specific settings
+
+After selecting a field type, ORSEE shows the settings that apply to that type. Some settings are shared by several types, while others are only meaningful for one specific type.
+
+* For `select_lang`, `radioline_lang`, and `checkboxlist_lang`, the available options are configured in Options/Items for profile fields. The field definition controls whether a `None` option is shown and whether values are ordered alphabetically or by the fixed order configured on the items page.
+
+* For `select_numbers`, the field definition controls:
+  * `Include a "none" option`
+  * `Start number`
+  * `End number`
+  * `Step size`
+  * `Reverse values`
+
+* The numeric settings for `select_numbers` can use `func:` expressions. What follows `func:` is interpreted as a PHP expression and evaluated at runtime. For example, for a year-of-birth field you can use `func:(int) date("Y")-100` as start value and `func:(int) date("Y")-17` as end value.
+
+* For `textline`, the field definition controls the visible field size, the maximal input length, and whether input should be forced to left-to-right direction. The latter can be useful for fields that store codes, IDs, or other left-to-right values even in right-to-left languages.
+
+* For `email`, the field definition controls the visible field size, maximal input length, and email entry mode. In email entry mode, ORSEE can either ask for the full email address or only for the local username part and add a fixed domain automatically. Email fields are always validated as email addresses.
+
+* For `phone`, the field definition controls the default country code, preferred countries shown at the top of the country picker, and whether the field is displayed/input as national or international number.
+
+* For `textarea`, the field definition controls the number of columns, number of rows, and wrapping mode.
+
+* For `date`, the field definition controls:
+  * `Date default`: none, fixed date, or current date.
+  * `Date format`: full date, month and year, or year only.
+  * `Fixed default date`: the fixed default date if the mode is set to fixed date.
+
+* For `boolean`, the field definition controls whether the field is displayed as a checkbox or as a yes/no switch.
+
+* For legacy `select_list` and `radioline` fields, the old option values and language symbols are stored directly in the field definition. These settings are kept only for backward compatibility. For new fields, use `select_lang`, `radioline_lang`, or `checkboxlist_lang`.
+
 
 #### Localized labels and texts
 
@@ -128,12 +162,12 @@ The input control for the default value depends on the field type:
   * For `date`, ORSEE uses separate date-default settings.
   * For other field types, ORSEE shows a text input.
 
-If a `select_lang, `radioline_lang`, or `checkboxlist_lang` field has no options yet, ORSEE cannot show a default-value list. In that case, create the options first in Options/Items for profile fields.
+If a `select_lang`, `radioline_lang`, or `checkboxlist_lang` field has no options yet, ORSEE cannot show a default-value list. In that case, create the options first in Options/Items for profile fields.
 
-Date fields use the following settings:
-  * `Date default`: none, fixed date, or current date.
-  * `Date format`: full date, month and year, or year only.
-  * `Fixed default date`: the fixed default date if the mode is set to fixed date.
+
+#### Statistics
+
+The setting `Include in statistics` determines whether ORSEE includes the field in participant statistics, and if so whether it should be shown as pie chart or bar chart where applicable.
 
 #### Search and list behavior
 
@@ -155,16 +189,6 @@ The search properties determine whether a field is included in participant searc
 For a complete documentation of Perl Compatible Regular Expressions (PCRE) as used in PHP, see [http://php.net/manual/en/pcre.pattern.php](http://php.net/manual/en/pcre.pattern.php). Note that fields of type `email` are automatically checked for email address validity.
 
 * `No pattern match - Error text`: Localized error message shown if the regular expression does not match.
-
-The numeric settings for `select_numbers` can use `func:` expressions. What follows "func:" is interpreted as a PHP expression and is evaluated in runtime before the value is assigned. For example, for a year-of-birth field you can use:
-```text
-func:(int) date("Y")-100
-```
-as start value and
-```text
-func:(int) date("Y")-17
-```
-as end value.
 
 
 #### Uniqueness checks
