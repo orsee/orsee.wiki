@@ -68,7 +68,7 @@
       * [Budgets](Online-configuration%3A-Items#budgets)
       * [Payment types](Online-configuration%3A-Items#payment-types)
       * [Mailboxes](Online-configuration%3A-Items#mailboxes)
-    * [Communication and content](Online-configuration%3A-Communication-and-site-content)
+    * [Communication and site content](Online-configuration%3A-Communication-and-site-content)
       * [Public content](Online-configuration%3A-Communication-and-site-content#public-content)
       * [Email templates](Online-configuration%3A-Communication-and-site-content#email-templates)
       * [FAQs](Online-configuration%3A-Communication-and-site-content#faqs)
