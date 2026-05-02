@@ -1,5 +1,5 @@
 
-We provide a script that allows you to import participant profiles from a data file. The script is located in the `install` folder and called `data_import_txt.php`.
+We provide a script that allows you to import participant profiles from a data file. The script is located in the `install/data_import` folder and called `data_import_txt.php`.
 
 To prepare your ORSEE installation for the data import, do the following:
 
@@ -10,7 +10,7 @@ To prepare your ORSEE installation for the data import, do the following:
   * Prepare a data file, where the columns contain the values for participant profile fields. For select_lang/radioline_lang items, the data needs to contain the ID of the respective value (e.g. the column for fields of studies should not contain values like "Economics", but the internal ORSEE Id number for "Economics", as listed in the repesctive table in Options/Items for profile fields of type "select_lang"/"radioline_lang"/Main field of studies.) For select/radioline fields (e.g. the original "gender"), the data needs to contain the option values (see Options/Participant profile fields/Edit ...).
   * The data file should *not* contain a header. You will need the respective column numbers below, column numbering starts with 0.
   * Save the file as "tab-separated txt file".
-  * Put the participant data file into the install/ folder, next to this script.
+  * Put the participant data file into the install/data_import/ folder, next to this script.
   * Fill in the configuration section at the top of the script `data_import_txt.php`.
 
 The script will use the database configuration in `config/settings.php` to import the data.
