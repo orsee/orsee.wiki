@@ -151,13 +151,22 @@ On the page Options/Default Values you may configure all values preselected in i
 
 ### Colors
 
-You can choose most colors used in the system with the online tool provided in Options/Colors. On the top left of the page you can choose the ORSEE style (see also [Styles](Installation%3A-Styles)) for which you want to edit colors, go there by clicking `Go`.
+You can choose most colors used in the system with the online tool provided in Options/Colors. On the top left of the page you can choose the ORSEE style (see also [Styles](Installation%3A-Styles)) for which you want to edit colors, go there by clicking `Apply`. You can export your color scheme as a .json file, e.g. to move it to a different style folder.
 
-The colors are grouped and contain some meaningful names. To change a color, either edit the text (colors are given in hexadecimal code), or click on the small color field. The latter will open a small popup where you can choose the color. A click on the `OK` button in the popup will transfer the chosen color code to the text field.
+Colors in ORSEE are applied as follows:
+* If a color is non-empty in Options/Colors (and thus defined in the database for the current style), then that color is used.
+* Otherwise, the color from the colors.json file in the respective style folder is used.
+* Otherwise, the ORSEE default color is used.
 
-The fields for `calendar_public_experiment_sessions`, `calendar_public_experiment_sessions`, and `calendar_event_reservation` are different, they expect lists of colors, separated by commas. You can use hex-codes here as int he other fields, or color names (see for example here: http://www.w3schools.com/html/html_colornames.asp). When displaying sessions in the ORSEE public calendar, the system will take the color list in `calendar_public_experiment_sessions` and assign them to different experiments, rotating through if there are more experiments than colors in the list. The same procedure is applied for experiments in the admin calendar (`calendar_public_experiment_sessions`) and for events in both calendars (`calendar_event_reservation`). If you want all experiments/events to be displayed in the same color, simply specify only one color in the list.
+So, to reset all colors of a style to the colors in the colors.json file, just empty all color values in this form and click "Change". ORSEE will then refill all colors with the values from colors.json. If that file does not exist, ORSEE will refill with default colors (= style "orsee" that comes with the software).
 
-The colors that will have the biggest effect on the overall design of the page are the ones listed in the subsections `Colors for header`, `Color to be used in <body> tag of html page`, and `Colors for any kind of lists`.
+Colors are wired into ORSEE's CSS file via CSS variables. The CSS style file orsee.css takes these colors and assigns them to internal (light mode) color variables. Dark mode color variables are automatically derived from their light mode versions. Further orsee.css rules as well as the CSS rules in orsee_core.css use these colors to style ORSEE page content.
+
+On Options/Colors, the colors are grouped and contain some meaningful names. To change a color, either edit the text (colors are given in hexadecimal code), or click on the small color field. The latter will open a small popup where you can choose the color. A click on the `OK` button in the popup will transfer the chosen color code to the text field.
+
+The fields for `calendar_public_experiment_sessions`, `calendar_public_experiment_sessions`, and `calendar_event_reservation` are different, they expect lists of colors, separated by commas. You can use hex-codes here as in the other fields, or color names (see for example here: http://www.w3schools.com/html/html_colornames.asp). When displaying sessions in the ORSEE public calendar, the system will take the color list in `calendar_public_experiment_sessions` and assign them to different experiments, rotating through if there are more experiments than colors in the list. The same procedure is applied for experiments in the admin calendar (`calendar_public_experiment_sessions`) and for events in both calendars (`calendar_event_reservation`). If you want all experiments/events to be displayed in the same color, simply specify only one color in the list.
+
+The colors that will have the biggest effect on the overall design of the page are the ones listed in the subsections `Colors for header`, `Color for content`, and `ORSEE menu colors`.
 
 ### Regular tasks
 
