@@ -1,7 +1,152 @@
 
-### Public content
+### Public and admin menu
 
-In Options/Public content you can edit the lab-specific content on the Welcome (mainpage_welcome), the Rules (rules), the Privacy Policy (privacy_policy), the Imprint (impressum), the Contact page (contact) and the Temporarily Closed page (error_temporary_disabled) in the public area, as well as the Welcome page in the experimenter area (admin_mainpage). The overview page lists the content name and the content itself in the installed languages. Following the 'edit' links you may change the content. Note, that you are allowed to use HTML tags to format the content.
+The public and administration menus are configured in Options/Communication and site content:
+  * `Public menu and pages`
+  * `Admin menu and pages`
+
+Public pages such as the welcome text, rules, privacy policy, legal notice/impressum, contact page, and additional custom pages are managed as menu items with richtext content (see below). The same editor is also used for editable admin-area pages, for example the admin main page.
+
+The menu editor shows the current menu structure as an ordered list. You can move items by drag and drop, hide menu items, remove removable items, and add new items. After changing the order or adding/removing items, click `Save`.
+
+Depending on the menu area and item type, the editor can contain the following item types:
+  * Existing ORSEE page links: fixed links to ORSEE functions, such as registration, login, calendar, FAQs, My data, enrollments, and similar pages.
+  * Richtext page: a page whose content is edited inside ORSEE using the richtext syntax described below.
+  * Head item: a menu heading/grouping item without its own page content.
+  * Spacer: a visual separator in the menu.
+  * External link: a link to an external URL.
+
+For each editable menu item, you can configure the menu text and page title in all installed languages. For public menu items, you can also choose whether the item is shown always, only to logged-in participants, or only to visitors who are not logged in. For admin menu items, some items can be hidden for selected admin types.
+
+For richtext pages, use the `Edit content` button on the menu item edit page. This opens the localized richtext editor.
+
+The visual display mode of the public and admin menus (vertical, horizontal static, horizontal dynamic) is configured in Options/[General settings](Online-configuration%3A-System-setup), using the settings `Menu mode for Public Area` and `Menu mode for Administration Area`. If enabled in [General settings](Online-configuration%3A-System-setup), the public menu can also include a compact language selector.
+
+The public downtime page is the page shown when the public site is stopped in Options/[General settings](Online-configuration%3A-System-setup). It is edited from `Public menu and pages` using the `Edit downtime page` button. This page is also a richtext page.
+
+### Richtext pages
+
+Default or custom richtext pages can be used to display information to the public, to participants, or to admins. Examples include the welcome page, a rules page, the privacy policy, legal notice/impressum, or a contact page. Richtext pages use a simple wiki-like markup. This avoids allowing arbitrary HTML while still supporting the formatting normally needed for public information pages. Each language has its own content field, so you can edit the page content separately for all installed languages.
+
+A small amount of legacy HTML is converted for backward compatibility, but new content should use the richtext syntax below.
+
+##### Paragraphs and headings
+
+Start a new paragraph by leaving one empty line.
+
+Use headings on their own line:
+
+```text
+= Larger heading =
+== Smaller heading ==
+```
+
+##### Inline formatting
+
+```text
+''italics''
+'''bold'''
+__underlined__
+```
+
+##### Links
+```text
+[https://example.org Link text]
+```
+
+External links are displayed as links and marked with an external-link icon.
+
+##### Images
+
+```text
+{{image:https://example.org/pic.jpg}}
+{{image:https://example.org/pic.jpg|Description}}
+{{image:https://example.org/pic.jpg|Description|40%}}
+```
+
+The second part is the alternative text. The third part is an optional width. Widths can be given in units such as `%`, `px`, `rem`, `em`, `vw`, or `vh`. If only a number is given, ORSEE treats it as pixels.
+
+##### Centered blocks
+
+```text
+{{center:start}}
+
+This text is centered.
+
+{{center:end}}
+```
+
+##### Lists
+
+Unordered lists use `*`. More stars create nested levels.
+
+```text
+* First item
+* Second item
+** Nested item
+```
+
+Ordered lists use `#`.
+
+```text
+# First item
+# Second item
+## Nested item
+```
+
+##### Tables
+
+Simple tables use `|` to separate cells.
+
+```text
+| Column 1 | Column 2 |
+| Value 1 | Value 2 |
+```
+
+A line break inside a table cell can be added with:
+
+```text
+{{br}}
+```
+
+Cell alignment can be set by using colons inside the cell:
+
+```text
+|: left-aligned |: centered :| right-aligned :|
+```
+
+Alternatively, a separator row can define column alignment:
+
+```text
+| Left | Center | Right |
+| :--- | :---: | ---: |
+| A | B | C |
+```
+
+##### Page width and vertical space
+
+You can start a new centered content block with a maximum width:
+
+```text
+{{page-width:70%}}
+```
+
+On mobile devices, such blocks are displayed at full width.
+
+You can add vertical space with:
+
+```text
+{{spacer:2}}
+```
+
+This adds a vertical space of `2em`.
+
+#### Notes for upgrades
+
+When upgrading from an older ORSEE version, existing public content is kept where possible and rendered through the richtext system. However, old content may still contain HTML. It is recommended to review all public pages after upgrading and convert old HTML formatting to the richtext syntax above.
+
+Also review FAQ questions and answers, since these are displayed with the same richtext rendering rules.
+
 
 ### Email templates
 
